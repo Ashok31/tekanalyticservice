@@ -54,10 +54,16 @@ as the sole gate for whether a row counts toward KPIs and charts. Rows where it 
 
 ## Cleaning logic — `Region_Raw` / `Sales_Channel_Raw`
 
-Per REQ-011 and the SCRUM-6 description, cleaning is: **trim whitespace, then title-case.**
+Base step, per REQ-011 and the SCRUM-6 description: **trim whitespace, then title-case.**
+On top of that, an alias-normalization pass collapses known abbreviations/synonyms so the
+dashboard's own cleaning (computed independently from `Clean_Region`/`Clean_Channel`, per the
+"Decision" below) still lands on the same canonical 4 regions / 3 channels.
 
 ```js
-function cleanText(raw) {
+const REGION_ALIASES = { E: 'East', N: 'North', S: 'South', W: 'West' };
+const CHANNEL_ALIASES = { 'Direct Sales': 'Direct', Reseller: 'Partner', 'E-commerce': 'Online' };
+
+function titleCase(raw) {
   return raw
     .trim()
     .toLowerCase()
@@ -67,30 +73,34 @@ function cleanText(raw) {
     .join(' ');
 }
 
-row.Region = cleanText(row.Region_Raw);          // " north " -> "North"
-row.Sales_Channel = cleanText(row.Sales_Channel_Raw); // "ONLINE" -> "Online"
+function cleanRegion(raw) {
+  const titled = titleCase(raw);
+  return REGION_ALIASES[titled] || titled;
+}
+
+function cleanChannel(raw) {
+  const titled = titleCase(raw);
+  return CHANNEL_ALIASES[titled] || titled;
+}
+
+row.Region = cleanRegion(row.Region_Raw);               // " north " -> "North"; "E" -> "East"
+row.Sales_Channel = cleanChannel(row.Sales_Channel_Raw); // "ONLINE" -> "Online"; "Reseller" -> "Partner"
 ```
 
 Applied to the actual data:
-- `Region_Raw` values seen: `" east "`, `" north "`, `E`, `EAST`, `East`, `N`, `NORTH`, `North`, `S`, `SOUTH`, `South`, `South `, `W`, `WEST`, `West`, `West `
-- `Sales_Channel_Raw` values seen: `" direct "`, `" online "`, `" partner "`, `DIRECT`, `Direct`, `Direct Sales`, `E-commerce`, `ONLINE`, `Online`, `PARTNER`, `Partner`, `Reseller`
+- `Region_Raw` values seen: `" east "`, `" north "`, `E`, `EAST`, `East`, `N`, `NORTH`, `North`, `S`, `SOUTH`, `South`, `South `, `W`, `WEST`, `West`, `West ` → all normalize to `East`/`North`/`South`/`West`
+- `Sales_Channel_Raw` values seen: `" direct "`, `" online "`, `" partner "`, `DIRECT`, `Direct`, `Direct Sales`, `E-commerce`, `ONLINE`, `Online`, `PARTNER`, `Partner`, `Reseller` → all normalize to `Direct`/`Online`/`Partner`
 
 ### Decision: dashboard derives its own `Region`/`Sales_Channel`, ignoring `Clean_Region`/`Clean_Channel`
 
-The CSV ships precomputed `Clean_Region` (`East`/`North`/`South`/`West`) and `Clean_Channel`
-(`Direct`/`Online`/`Partner`) columns that already collapse abbreviations correctly. Per the
-literal REQ-011/SCRUM-6 spec ("cleans Region_Raw and Sales_Channel_Raw — trim whitespace,
-title-case"), the dashboard computes its **own** `Region`/`Sales_Channel` from the raw columns
-instead of reading the precomputed ones, so the cleaning logic lives in `dashboard.html` and
-isn't silently dependent on upstream data prep.
-
-**Known gap this creates:** trim+title-case does not expand abbreviations or synonyms. `"E"`,
-`"N"`, `"S"`, `"W"` stay as single letters (distinct dropdown entries from `"East"`, `"North"`,
-etc.), and `"Reseller"` / `"E-commerce"` / `"Direct Sales"` stay as their own channel values
-rather than collapsing into `Partner`/`Online`/`Direct`. This means the Region and Channel filter
-dropdowns will show more distinct options than the 4 regions / 3 channels a stakeholder might
-expect from `Clean_Region`/`Clean_Channel`. This is called out as an **open item** — flagging it
-here rather than silently adding an abbreviation-expansion map that isn't in the approved spec.
+The CSV ships precomputed `Clean_Region`/`Clean_Channel` columns, but per the literal
+REQ-011/SCRUM-6 spec ("cleans Region_Raw and Sales_Channel_Raw"), the dashboard computes its
+**own** `Region`/`Sales_Channel` from the raw columns rather than reading the precomputed ones —
+the cleaning logic lives in `dashboard.html`, not in upstream data prep. The alias maps above
+close the gap this would otherwise leave (abbreviations/synonyms not expanding under plain
+trim+title-case), so the dashboard's independently-derived values match the CSV's own
+`Clean_Region`/`Clean_Channel` 1:1 for this dataset. Any `Region_Raw`/`Sales_Channel_Raw` value
+not covered by an alias falls back to plain trim+title-case.
 
 ---
 
@@ -122,15 +132,15 @@ filter change. Proposed library: **Chart.js** via CDN (per REQ-011 Dependencies 
 | Category revenue | Donut | `Product_Category` | `Σ Net_Revenue` per category |
 | Return rate by channel | Bar | `Sales_Channel` (cleaned) | `COUNT(Return_Flag === "Yes") / COUNT(rows) × 100` per channel |
 
-### Open item: no target column exists
+### Decision: target = region's own average monthly Net Revenue
 
-`data/sales_data.csv` has no target/quota field (flagged already in REQ-011's open questions).
-This design proposes: **Target(region) = that region's own average monthly `Net_Revenue`
-across the full year**, computed independent of the active filters, so it acts as a stable
-benchmark rather than shifting every time the filter changes. The chart would label the second
-series "Target (avg. monthly)" rather than implying a real business quota. **This is a stand-in,
-not a business-approved target — needs explicit sign-off before implementation**, or a real
-`Region_Target` column added to the CSV.
+`data/sales_data.csv` has no target/quota field. Approved approach: **Target(region) = that
+region's own average monthly `Net_Revenue` across the full year**, computed independent of the
+active filters, so it acts as a stable benchmark rather than shifting every time a filter
+changes. The chart labels the second series "Target (avg. monthly)" so it reads as a computed
+benchmark, not a claimed business quota. If a real `Region_Target` figure is supplied later
+(e.g. a `Region_Target` column added to the CSV), this computed benchmark should be swapped for
+it.
 
 ---
 
