@@ -445,11 +445,8 @@ Never duplicate content between GitHub and Confluence. Each has a distinct purpo
 ### Confluence Setup
 - **Cloud ID**: `f21ce0eb-60f6-49d3-804c-476c3a5d1432`
 - **Site**: `https://teksystems-team-wwydvs1i.atlassian.net/wiki`
-- **Space**: TBD — no Confluence space currently exists on this site (`getConfluenceSpaces`
-  returns empty). A space must be created manually in the Confluence UI before Claude can
-  create the parent index page; Claude cannot create spaces via the API.
-- **Parent page for all design docs**: TBD — create `analyticservice — Design Documents Index`
-  as the first page in the space above once it exists, then record its `pageId` here.
+- **Space**: Ashok Peddhirappa's personal space (`spaceId: 98312`, key `~61d7097f326554006c190f2f`)
+- **Parent page for all design docs**: `analyticservice — Design Documents Index` (`pageId: 294928`)
 - Each feature/component gets its own **child page** titled `[analyticservice] <Feature or Component Name>`.
 
 ### Rule: Always Cross-Reference Automatically

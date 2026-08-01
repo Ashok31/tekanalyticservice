@@ -6,7 +6,7 @@
 | **Author** | Claude (on behalf of chakra.urs@gmail.com) |
 | **Requirement** | [REQ-011](../requirements/REQ-011-sales-dashboard-csv.md) |
 | **Jira** | [SCRUM-6](https://teksystems-team-wwydvs1i.atlassian.net/browse/SCRUM-6) |
-| **Confluence** | — (blocked — see "Confluence pairing" note at the end of this doc) |
+| **Confluence** | https://teksystems-team-wwydvs1i.atlassian.net/wiki/spaces/~61d7097f326554006c190f2f/pages/491534/analyticservice+Sales+Dashboard+from+CSV+Data |
 | **Figma** | — (no Figma spec provided) |
 | **Status** | Approved |
 
@@ -165,12 +165,11 @@ it.
 
 ---
 
-## Confluence pairing (blocker — needs your input)
+## Confluence pairing
 
-CLAUDE.md requires every design doc to be paired with a Confluence page under
-`srivenkatarama.atlassian.net` (space `65858`). This session's Atlassian access is actually to a
-**different** site, `teksystems-team-wwydvs1i.atlassian.net` (where SCRUM-6 itself lives), and
-that site currently has **zero Confluence spaces** provisioned — `getConfluenceSpaces` returned
-an empty list. I can't create the paired page automatically as instructed. Let me know if you'd
-like me to create a space/page on `teksystems-team-wwydvs1i.atlassian.net` instead, or if
-Confluence access needs to be granted/reconfigured for this session first.
+Paired Confluence page created under `teksystems-team-wwydvs1i.atlassian.net`, space
+`~61d7097f326554006c190f2f` (Ashok Peddhirappa's personal space), nested under the new
+`analyticservice — Design Documents Index` parent page: [\[analyticservice\] Sales Dashboard from
+CSV Data](https://teksystems-team-wwydvs1i.atlassian.net/wiki/spaces/~61d7097f326554006c190f2f/pages/491534/analyticservice+Sales+Dashboard+from+CSV+Data).
+It holds the architecture overview, ADR-style decision log, and scope — not a duplicate of the
+technical detail in this file, per the GitHub/Confluence split in CLAUDE.md §10.
