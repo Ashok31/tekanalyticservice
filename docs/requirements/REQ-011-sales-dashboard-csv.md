@@ -5,11 +5,11 @@
 | **ID** | REQ-011 |
 | **Jira ticket** | [SCRUM-6](https://teksystems-team-wwydvs1i.atlassian.net/browse/SCRUM-6) |
 | **Type** | UI |
-| **Status** | Draft |
+| **Status** | Approved |
 | **Author** | Claude (on behalf of chakra.urs@gmail.com) |
 | **Date** | 2026-08-01 |
 | **Figma** | — (no Figma spec provided; see Open questions) |
-| **PR / Commit** | — |
+| **PR / Commit** | [PR #2](https://github.com/Ashok31/tekanalyticservice/pull/2) |
 
 ## Description
 Build a standalone, client-side sales dashboard (`dashboard.html`) that loads a static CSV
