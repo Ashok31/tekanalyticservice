@@ -1,0 +1,729 @@
+Order_ID,Order_Date,Region_Raw,State,Sales_Channel_Raw,Product_Category,Product,Salesperson,Customer_Type,Units,Unit_Price,Discount_Pct,Unit_Cost,Return_Flag,Customer_Rating,Clean_Region,Clean_Channel,Gross_Sales,Net_Revenue,Total_Cost,Profit,Margin_Pct,Month_Start,Data_Quality_Flag,Include_In_Analysis
+ORD-250001,45668, north ,Delhi,Online,Furniture,Standing Desk,Aisha Khan,Existing,1,38300,0.1,25000,No,3.9,North,Online,38300,34470,25000,9470,0.274731651,45658,OK,Yes
+ORD-250002,45659,North,Punjab,Partner,Technology,Wireless Headset,Meera Shah,New,5,6550,0.1,3800,Yes,2.6,North,Partner,32750,29475,19000,10475,0.35538592,45658,OK,Yes
+ORD-250003,45659,North,Punjab,DIRECT,Services,Installation,Aisha Khan,New,1,7350,0.03,3000,Yes,3.8,North,Direct,7350,7129.5,3000,4129.5,0.579213129,45658,OK,Yes
+ORD-250004,45658, north ,Haryana,Partner,Furniture,Standing Desk,Aisha Khan,Existing,3,38350,0.12,25000,No,4.9,North,Partner,115050,101244,75000,26244,0.259215361,45658,OK,Yes
+ORD-250005,45668,North,Delhi,Direct,Accessories,Keyboard,Daniel Reed,Existing,6,2750,0.08,1300,Yes,3.4,North,Direct,16500,15180,7800,7380,0.486166008,45658,OK,Yes
+ORD-250006,45677,North,Haryana,Direct,Services,Installation,Aisha Khan,Existing,4,7500,0.03,3000,No,4,North,Direct,30000,29100,12000,17100,0.587628866,45658,OK,Yes
+ORD-250007,45679,NORTH,Punjab,Partner,Services,Support Plan,Aisha Khan,Existing,2,11850,0.15,2800,No,4.5,North,Partner,23700,20145,5600,14545,0.722015388,45658,OK,Yes
+ORD-250008,45661,North,Delhi,Direct,Accessories,Keyboard,Aisha Khan,Existing,3,2750,0.03,1300,No,4.1,North,Direct,8250,8002.5,3900,4102.5,0.512652296,45658,OK,Yes
+ORD-250009,45684,North,Haryana,Online,Technology,Wireless Headset,Meera Shah,New,4,6350,0.15,3800,No,4.7,North,Online,25400,21590,15200,6390,0.295970357,45658,OK,Yes
+ORD-250010,45678,North,Punjab,Direct,Accessories,Keyboard,Daniel Reed,Existing,3,2800,0.08,1300,No,4.7,North,Direct,8400,7728,3900,3828,0.495341615,45658,OK,Yes
+ORD-250011,45672,N,Delhi,Partner,Accessories,Webcam,Meera Shah,Existing,3,4750,0.12,2400,No,4.3,North,Partner,14250,12540,7200,5340,0.425837321,45658,OK,Yes
+ORD-250012,45675,North,Haryana,Reseller,Furniture,Storage Cabinet,Meera Shah,Existing,1,26200,0.12,17500,No,4.2,North,Partner,26200,23056,17500,5556,0.240978487,45658,OK,Yes
+ORD-250013,45683,North,Haryana,Online,Furniture,Standing Desk,Daniel Reed,New,1,38100,0.05,25000,No,4.2,North,Online,38100,36195,25000,11195,0.309296864,45658,OK,Yes
+ORD-250014,45661,NORTH,Delhi,Direct,Technology,Laptop Dock,Daniel Reed,Existing,1,12850,0.03,8200,No,3.6,North,Direct,12850,12464.5,8200,4264.5,0.342131654,45658,OK,Yes
+ORD-250015,45673,North,Punjab,Reseller,Technology,Wireless Headset,Aisha Khan,Existing,1,6350,0.15,3800,No,4.7,North,Partner,6350,5397.5,3800,1597.5,0.295970357,45658,OK,Yes
+ORD-250016,45666,South,Telangana,ONLINE,Furniture,Storage Cabinet,Priya Nair,Existing,2,26750,0.1,17500,No,4,South,Online,53500,48150,35000,13150,0.273104881,45658,OK,Yes
+ORD-250017,45679,South,Telangana,Online,Technology,Wireless Headset,John Mathew,Existing,2,6350,0.12,3800,No,3.9,South,Online,12700,11176,7600,3576,0.319971367,45658,OK,Yes
+ORD-250018,45672,South,Karnataka,Online,Technology,Wireless Headset,Priya Nair,New,1,6400,0.1,3800,No,4.1,South,Online,6400,5760,3800,1960,0.340277778,45658,OK,Yes
+ORD-250019,45668,South ,Tamil Nadu,Partner,Accessories,Webcam,John Mathew,Existing,6,4800,0.08,2400,No,4.8,South,Partner,28800,26496,14400,12096,0.456521739,45658,OK,Yes
+ORD-250020,45658,South,Tamil Nadu,Partner,Furniture,Ergonomic Chair,Ravi Kumar,Existing,3,21650,0.15,13500,Yes,3.4,South,Partner,64950,55207.5,40500,14707.5,0.266404021,45658,OK,Yes
+ORD-250021,45669,South,Karnataka,DIRECT,Services,Installation,Ravi Kumar,New,1,7600,0.05,3000,No,4.2,South,Direct,7600,7220,3000,4220,0.584487535,45658,OK,Yes
+ORD-250022,45673,South,Telangana,Online,Technology,24-inch Monitor,Ravi Kumar,Existing,2,18100,0.1,13200,No,4.9,South,Online,36200,32580,26400,6180,0.189686924,45658,OK,Yes
+ORD-250023,45670,South,Tamil Nadu,Direct,Accessories,Keyboard,Priya Nair,Existing,5,2750,0.03,1300,No,4.7,South,Direct,13750,13337.5,6500,6837.5,0.512652296,45658,OK,Yes
+ORD-250024,45688,South,Telangana,Direct,Accessories,Mouse,Ravi Kumar,Existing,7,1650,0.08,650,No,3.6,South,Direct,11550,10626,4550,6076,0.571805007,45658,OK,Yes
+ORD-250025,45662,SOUTH,Telangana,Online,Furniture,Standing Desk,Priya Nair,Existing,2,39100,0.12,25000,No,4.5,South,Online,78200,68816,50000,18816,0.273424785,45658,OK,Yes
+ORD-250026,45670,SOUTH,Karnataka,Online,Services,Support Plan,Priya Nair,Existing,1,11650,0.12,2800,No,4.6,South,Online,11650,10252,2800,7452,0.72688256,45658,OK,Yes
+ORD-250027,45659,South,Karnataka,Online,Accessories,Webcam,Priya Nair,New,3,4900,0.05,2400,No,4.6,South,Online,14700,13965,7200,6765,0.484425349,45658,OK,Yes
+ORD-250028,45669,South,Tamil Nadu,Online,Technology,24-inch Monitor,Priya Nair,New,4,18450,0.08,13200,No,4.4,South,Online,73800,67896,52800,15096,0.222340049,45658,OK,Yes
+ORD-250029,45679,South,Tamil Nadu,Online,Accessories,Keyboard,John Mathew,Existing,8,2800,0.08,1300,No,4.2,South,Online,22400,20608,10400,10208,0.495341615,45658,OK,Yes
+ORD-250030,45682,South ,Karnataka,Online,Furniture,Standing Desk,Priya Nair,New,2,38850,0.12,25000,No,4.4,South,Online,77700,68376,50000,18376,0.268749269,45658,OK,Yes
+ORD-250031,45668,East,West Bengal,Direct,Accessories,Mouse,Arjun Sen,Existing,5,1600,0.03,650,No,4.4,East,Direct,8000,7760,3250,4510,0.581185567,45658,OK,Yes
+ORD-250032,45665,East,Assam,Direct,Furniture,Ergonomic Chair,Sara Ali,Existing,1,21950,0,13500,No,4.5,East,Direct,21950,21950,13500,8450,0.384965831,45658,OK,Yes
+ORD-250033,45661,East,West Bengal,Partner,Services,Support Plan,Arjun Sen,Existing,4,12000,0.12,2800,No,4.3,East,Partner,48000,42240,11200,31040,0.734848485,45658,OK,Yes
+ORD-250034,45658,East,West Bengal,Direct Sales,Technology,Laptop Dock,Arjun Sen,Existing,2,12500,0,8200,No,,East,Direct,25000,25000,16400,8600,0.344,45658,MISSING RATING,Yes
+ORD-250035,45688,East,Odisha,Online,Accessories,Keyboard,Neha Bose,New,2,2850,0.12,1300,No,4.2,East,Online,5700,5016,2600,2416,0.481658692,45658,OK,Yes
+ORD-250036,45688,East,Odisha,Direct,Services,Support Plan,Neha Bose,Existing,1,12100,0.08,2800,No,4.3,East,Direct,12100,11132,2800,8332,0.748472871,45658,OK,Yes
+ORD-250037,45681,East,Assam,E-commerce,Accessories,Webcam,Neha Bose,Existing,2,4650,0.15,2400,No,4.2,East,Online,9300,7905,4800,3105,0.392789374,45658,OK,Yes
+ORD-250038,45677,East,West Bengal,Direct,Furniture,Storage Cabinet,Arjun Sen,Existing,2,26600,0.05,17500,No,4,East,Direct,53200,50540,35000,15540,0.307479224,45658,OK,Yes
+ORD-250039,45679,East,Odisha, online ,Technology,Laptop Dock,Arjun Sen,Existing,3,12500,0.08,8200,No,4.1,East,Online,37500,34500,24600,9900,0.286956522,45658,OK,Yes
+ORD-250040,45677,East,West Bengal,ONLINE,Accessories,Webcam,Neha Bose,Existing,1,4650,0.1,2400,No,4,East,Online,4650,4185,2400,1785,0.426523297,45658,OK,Yes
+ORD-250041,45675,East,Odisha,Online,Furniture,Storage Cabinet,Sara Ali,Existing,2,25750,0.08,17500,No,4,East,Online,51500,47380,35000,12380,0.261291684,45658,OK,Yes
+ORD-250042,45672, east ,Assam,Direct,Technology,Wireless Headset,Neha Bose,Existing,2,6450,0,3800,No,4.6,East,Direct,12900,12900,7600,5300,0.410852713,45658,OK,Yes
+ORD-250043,45668, east ,Odisha,Online,Accessories,Webcam,Neha Bose,Existing,6,4850,0.08,2400,No,4.7,East,Online,29100,26772,14400,12372,0.462124608,45658,OK,Yes
+ORD-250044,45686, east ,Assam,Direct,Furniture,Ergonomic Chair,Sara Ali,Existing,2,21550,0.03,13500,No,4.9,East,Direct,43100,41807,27000,14807,0.354175138,45658,OK,Yes
+ORD-250045,45672, east ,West Bengal,DIRECT,Accessories,Webcam,Sara Ali,Existing,7,4750,0.05,2400,Yes,1.7,East,Direct,33250,31587.5,16800,14787.5,0.468144044,45658,OK,Yes
+ORD-250046,45670,W,Gujarat,Direct,Furniture,Storage Cabinet,Emily Chen,Existing,1,25300,0.03,17500,No,3.5,West,Direct,25300,24541,17500,7041,0.286907624,45658,OK,Yes
+ORD-250047,45677,West,Gujarat,Online,Furniture,Ergonomic Chair,Rohit Mehta,New,3,21600,0.1,13500,No,3.8,West,Online,64800,58320,40500,17820,0.305555556,45658,OK,Yes
+ORD-250048,45668,West,Maharashtra,Partner,Technology,Wireless Headset,Karan Patel,Existing,4,6500,0.12,3800,Yes,3,West,Partner,26000,22880,15200,7680,0.335664336,45658,OK,Yes
+ORD-250049,45681,West,Maharashtra,Partner,Technology,Wireless Headset,Rohit Mehta,New,5,6550,0.15,3800,No,3.1,West,Partner,32750,27837.5,19000,8837.5,0.317467445,45658,OK,Yes
+ORD-250050,45676,West ,Rajasthan,Direct,Accessories,Mouse,Rohit Mehta,New,2,1650,0.05,650,No,4.3,West,Direct,3300,3135,1300,1835,0.585326954,45658,OK,Yes
+ORD-250051,45663,West,Gujarat,Direct,Furniture,Storage Cabinet,Rohit Mehta,Existing,2,26300,0.08,17500,No,4.4,West,Direct,52600,48392,35000,13392,0.276739957,45658,OK,Yes
+ORD-250052,45687,W,Maharashtra,Partner,Accessories,Keyboard,Karan Patel,Existing,3,2750,0.12,1300,No,3.8,West,Partner,8250,7260,3900,3360,0.462809917,45658,OK,Yes
+ORD-250053,45662,West,Maharashtra,Direct,Furniture,Storage Cabinet,Karan Patel,Existing,2,25600,0,17500,No,3.9,West,Direct,51200,51200,35000,16200,0.31640625,45658,OK,Yes
+ORD-250054,45665,WEST,Maharashtra,Direct,Technology,Wireless Headset,Karan Patel,Existing,2,6450,0.08,3800,No,4.4,West,Direct,12900,11868,7600,4268,0.359622514,45658,OK,Yes
+ORD-250055,45669,West,Maharashtra, direct ,Furniture,Storage Cabinet,Rohit Mehta,Existing,1,25700,0.05,17500,Yes,2,West,Direct,25700,24415,17500,6915,0.283227524,45658,OK,Yes
+ORD-250056,45670,West,Gujarat,Direct,Accessories,Keyboard,Emily Chen,Existing,4,2800,0.05,1300,No,3.2,West,Direct,11200,10640,5200,5440,0.511278195,45658,OK,Yes
+ORD-250057,45662,West,Maharashtra,Direct,Technology,24-inch Monitor,Emily Chen,Existing,1,18050,0,13200,No,4.2,West,Direct,18050,18050,13200,4850,0.268698061,45658,OK,Yes
+ORD-250058,45659,West,Maharashtra,Direct Sales,Technology,Laptop Dock,Karan Patel,Existing,1,12500,0.08,8200,No,3.7,West,Direct,12500,11500,8200,3300,0.286956522,45658,OK,Yes
+ORD-250059,45687,West ,Maharashtra,Online,Accessories,Mouse,Karan Patel,Existing,2,1550,0.08,650,No,4.4,West,Online,3100,2852,1300,1552,0.544179523,45658,OK,Yes
+ORD-250060,45671,West,Rajasthan,Online,Technology,Wireless Headset,Emily Chen,Existing,1,6650,0.1,3800,No,3.4,West,Online,6650,5985,3800,2185,0.365079365,45658,OK,Yes
+ORD-250061,45703,North,Haryana, online ,Furniture,Standing Desk,Daniel Reed,New,2,38750,0.1,25000,No,4.4,North,Online,77500,69750,50000,19750,0.283154122,45689,OK,Yes
+ORD-250062,45691,North,Haryana,Online,Technology,24-inch Monitor,Daniel Reed,New,4,18400,0.08,13200,No,3.2,North,Online,73600,67712,52800,14912,0.220226843,45689,OK,Yes
+ORD-250063,45697,North,Haryana,Online,Technology,Wireless Headset,Daniel Reed,Existing,5,6600,0.12,3800,No,3.8,North,Online,33000,29040,19000,10040,0.345730028,45689,OK,Yes
+ORD-250064,45711,North,Punjab, online ,Accessories,Mouse,Meera Shah,Existing,11,1650,0.1,650,No,3.9,North,Online,18150,16335,7150,9185,0.562289562,45689,OK,Yes
+ORD-250065,45691,North,Delhi, direct ,Technology,Wireless Headset,Meera Shah,New,5,6600,0.05,3800,No,4.8,North,Direct,33000,31350,19000,12350,0.393939394,45689,OK,Yes
+ORD-250066,45702,North,Delhi,Direct,Technology,24-inch Monitor,Meera Shah,New,2,17500,0.08,13200,No,4.4,North,Direct,35000,32200,26400,5800,0.180124224,45689,OK,Yes
+ORD-250067,45698,North,Haryana,Direct,Technology,24-inch Monitor,Meera Shah,Existing,3,17850,0.03,13200,No,3.5,North,Direct,53550,51943.5,39600,12343.5,0.237633198,45689,OK,Yes
+ORD-250068,45703,North,Haryana,Direct,Technology,24-inch Monitor,Aisha Khan,Existing,2,18150,0,13200,No,4.1,North,Direct,36300,36300,26400,9900,0.272727273,45689,OK,Yes
+ORD-250069,45691,North,Haryana,Direct,Furniture,Standing Desk,Aisha Khan,Existing,3,37300,0,25000,No,4.1,North,Direct,111900,111900,75000,36900,0.329758713,45689,OK,Yes
+ORD-250070,45701,North,Haryana,Online,Technology,24-inch Monitor,Aisha Khan,Existing,1,17950,0.1,13200,No,3.8,North,Online,17950,16155,13200,2955,0.182915506,45689,OK,Yes
+ORD-250071,45709,North,Punjab,Online,Technology,Wireless Headset,Daniel Reed,New,5,6500,0.1,3800,No,4.4,North,Online,32500,29250,19000,10250,0.35042735,45689,OK,Yes
+ORD-250072,45693,N,Haryana,Partner,Accessories,Keyboard,Daniel Reed,Existing,7,2800,0.12,1300,No,0,North,Partner,19600,17248,9100,8148,0.472402597,45689,INVALID RATING,Yes
+ORD-250073,45706,North,Delhi,Online,Services,Installation,Daniel Reed,Existing,2,7300,0.1,3000,No,4.2,North,Online,14600,13140,6000,7140,0.543378995,45689,OK,Yes
+ORD-250074,45710,NORTH,Punjab,Online,Furniture,Standing Desk,Meera Shah,Existing,3,38850,0.05,25000,No,4,North,Online,116550,110722.5,75000,35722.5,0.322630902,45689,OK,Yes
+ORD-250075,45696,North,Punjab,PARTNER,Accessories,Webcam,Meera Shah,Existing,2,4800,0.1,2400,No,5,North,Partner,9600,8640,4800,3840,0.444444444,45689,OK,Yes
+ORD-250076,45694,South,Tamil Nadu, online ,Furniture,Standing Desk,Priya Nair,Existing,2,38600,0.05,25000,No,3.9,South,Online,77200,73340,50000,23340,0.318243796,45689,OK,Yes
+ORD-250077,45690,South,Telangana,Direct,Furniture,Standing Desk,Priya Nair,New,1,37800,0,25000,No,3.7,South,Direct,37800,37800,25000,12800,0.338624339,45689,OK,Yes
+ORD-250078,45689,South,Tamil Nadu,Online,Accessories,Mouse,Priya Nair,New,8,1600,0.12,650,No,4.2,South,Online,12800,11264,5200,6064,0.538352273,45689,OK,Yes
+ORD-250079,45691,South,Telangana,DIRECT,Accessories,Webcam,Ravi Kumar,Existing,9,4850,0.05,2400,No,4.3,South,Direct,43650,41467.5,21600,19867.5,0.479110147,45689,OK,Yes
+ORD-250080,45714,South ,Karnataka,Online,Services,Installation,John Mathew,Existing,3,7500,0.1,3000,No,4.7,South,Online,22500,20250,9000,11250,0.555555556,45689,OK,Yes
+ORD-250081,45704,South ,Telangana,Online,Accessories,Keyboard,John Mathew,Existing,9,2850,0.1,1300,Yes,2.3,South,Online,25650,23085,11700,11385,0.493177388,45689,OK,Yes
+ORD-250082,45695,SOUTH,Tamil Nadu,Direct,Technology,Laptop Dock,Ravi Kumar,New,2,12700,0.05,8200,No,4,South,Direct,25400,24130,16400,7730,0.320348114,45689,OK,Yes
+ORD-250083,45701,South,Karnataka,Partner,Technology,Laptop Dock,John Mathew,Existing,4,12450,0.08,8200,No,4,South,Partner,49800,45816,32800,13016,0.284092893,45689,OK,Yes
+ORD-250084,45711,S,Telangana,E-commerce,Technology,Laptop Dock,John Mathew,New,4,12600,0.05,8200,No,3.8,South,Online,50400,47880,32800,15080,0.314954052,45689,OK,Yes
+ORD-250085,45701,South,Karnataka,E-commerce,Furniture,Storage Cabinet,Priya Nair,New,3,26500,0.05,17500,No,4.5,South,Online,79500,75525,52500,23025,0.304865938,45689,OK,Yes
+ORD-250086,45699,South,Tamil Nadu, direct ,Services,Support Plan,Priya Nair,New,1,11700,0.05,2800,Yes,1.8,South,Direct,11700,11115,2800,8315,0.748088169,45689,OK,Yes
+ORD-250087,45706,South,Telangana, direct ,Technology,24-inch Monitor,Ravi Kumar,New,3,17850,0.05,13200,No,4.8,South,Direct,53550,50872.5,39600,11272.5,0.22158337,45689,OK,Yes
+ORD-250088,45712,South,Tamil Nadu,Partner,Accessories,Webcam,Priya Nair,Existing,3,4700,0.1,2400,No,4.2,South,Partner,14100,12690,7200,5490,0.432624113,45689,OK,Yes
+ORD-250089,45711,South,Telangana,Direct,Services,Installation,John Mathew,Existing,5,7500,0.05,3000,No,3.6,South,Direct,37500,35625,15000,20625,0.578947368,45689,OK,Yes
+ORD-250090,45702,South,Karnataka, direct ,Technology,Laptop Dock,Priya Nair,New,2,12800,0.08,8200,No,4.3,South,Direct,25600,23552,16400,7152,0.303668478,45689,OK,Yes
+ORD-250091,45696,E,Assam,Online,Services,Support Plan,Sara Ali,New,1,11900,0.08,2800,No,4.3,East,Online,11900,10948,2800,8148,0.744245524,45689,OK,Yes
+ORD-250092,45696,East,Odisha,Partner,Furniture,Ergonomic Chair,Neha Bose,New,2,21850,0.1,13500,No,4.1,East,Partner,43700,39330,27000,12330,0.313501144,45689,OK,Yes
+ORD-250093,45693,East,Assam,Partner,Furniture,Storage Cabinet,Sara Ali,New,3,26500,0.12,17500,No,4,East,Partner,79500,69960,52500,17460,0.249571184,45689,OK,Yes
+ORD-250094,45704,East,Odisha, partner ,Technology,Laptop Dock,Sara Ali,New,2,12500,0.18,8200,No,4.8,East,Partner,25000,20500,16400,4100,0.2,45689,OK,Yes
+ORD-250095,45711, east ,West Bengal,Online,Furniture,Ergonomic Chair,Arjun Sen,New,3,21950,0.15,13500,Yes,2.9,East,Online,65850,55972.5,40500,15472.5,0.27643039,45689,OK,Yes
+ORD-250096,45693,E,Odisha,Direct,Furniture,Storage Cabinet,Sara Ali,New,2,26000,0.08,17500,No,3.8,East,Direct,52000,47840,35000,12840,0.268394649,45689,OK,Yes
+ORD-250097,45695,East,Assam,Online,Accessories,Mouse,Neha Bose,Existing,5,1650,0.1,650,Yes,3.5,East,Online,8250,7425,3250,4175,0.562289562,45689,OK,Yes
+ORD-250098,45706, east ,West Bengal, direct ,Furniture,Standing Desk,Arjun Sen,Existing,2,37450,0.08,25000,No,3.9,East,Direct,74900,68908,50000,18908,0.274394845,45689,OK,Yes
+ORD-250099,45696,East,West Bengal,Direct,Accessories,Mouse,Arjun Sen,New,11,1550,0.03,650,No,3.8,East,Direct,17050,16538.5,7150,9388.5,0.567675424,45689,OK,Yes
+ORD-250100,45702,East,West Bengal,ONLINE,Accessories,Webcam,Arjun Sen,Existing,7,4950,0.12,2400,No,4.7,East,Online,34650,30492,16800,13692,0.449035813,45689,OK,Yes
+ORD-250101,45693,East,Assam,Direct,Furniture,Storage Cabinet,Arjun Sen,New,3,25250,0.08,17500,No,4.5,East,Direct,75750,69690,52500,17190,0.246663797,45689,OK,Yes
+ORD-250102,45700,East,West Bengal,Online,Furniture,Storage Cabinet,Sara Ali,Existing,2,25650,0.08,17500,No,4.6,East,Online,51300,47196,35000,12196,0.25841173,45689,OK,Yes
+ORD-250103,45698, east ,West Bengal,Online,Technology,24-inch Monitor,Sara Ali,Existing,2,17500,0.08,13200,No,4.2,East,Online,35000,32200,26400,5800,0.180124224,45689,OK,Yes
+ORD-250104,45711,East,Odisha,Partner,Furniture,Standing Desk,Neha Bose,New,3,37450,0.12,25000,No,4.1,East,Partner,112350,98868,75000,23868,0.241412793,45689,OK,Yes
+ORD-250105,45708,EAST,Odisha,Direct,Technology,Wireless Headset,Neha Bose,New,1,6550,0.08,3800,No,4.3,East,Direct,6550,6026,3800,2226,0.36939927,45689,OK,Yes
+ORD-250106,45696,West,Gujarat,ONLINE,Technology,Laptop Dock,Emily Chen,Existing,1,12800,0.08,8200,No,5,West,Online,12800,11776,8200,3576,0.303668478,45689,OK,Yes
+ORD-250107,45705,West,Gujarat,Partner,Furniture,Ergonomic Chair,Rohit Mehta,Existing,2,21500,0.12,13500,No,3.7,West,Partner,43000,37840,27000,10840,0.286469345,45689,OK,Yes
+ORD-250108,45715,West ,Maharashtra, online ,Accessories,Mouse,Rohit Mehta,Existing,12,1600,0.05,650,No,3.8,West,Online,19200,18240,7800,10440,0.572368421,45689,OK,Yes
+ORD-250109,45705,West,Maharashtra,Online,Furniture,Standing Desk,Emily Chen,Existing,1,37500,0.1,25000,No,4.8,West,Online,37500,33750,25000,8750,0.259259259,45689,OK,Yes
+ORD-250110,45697,West,Gujarat,Online,Technology,Laptop Dock,Emily Chen,Existing,4,12600,0.1,8200,No,3.8,West,Online,50400,45360,32800,12560,0.276895944,45689,OK,Yes
+ORD-250111,45704,WEST,Gujarat,Online,Furniture,Ergonomic Chair,Karan Patel,Existing,2,21350,0.12,13500,No,4.1,West,Online,42700,37576,27000,10576,0.281456249,45689,OK,Yes
+ORD-250112,45701,West,Gujarat,Online,Technology,Laptop Dock,Rohit Mehta,New,2,12850,0.1,8200,No,4.8,West,Online,25700,23130,16400,6730,0.290964116,45689,OK,Yes
+ORD-250113,45711,West ,Rajasthan,E-commerce,Furniture,Storage Cabinet,Karan Patel,Existing,2,25750,0.1,17500,No,4.4,West,Online,51500,46350,35000,11350,0.244875944,45689,OK,Yes
+ORD-250114,45705,West,Gujarat, partner ,Technology,24-inch Monitor,Emily Chen,Existing,2,17750,0.15,13200,No,3.8,West,Partner,35500,30175,26400,3775,0.125103563,45689,OK,Yes
+ORD-250115,45701,West,Maharashtra,Direct,Furniture,Ergonomic Chair,Emily Chen,New,2,21500,0.05,13500,No,3.8,West,Direct,43000,40850,27000,13850,0.339045288,45689,OK,Yes
+ORD-250116,45707,West ,Rajasthan,Online,Technology,Wireless Headset,Emily Chen,New,4,6450,0.15,3800,No,6,West,Online,25800,21930,15200,6730,0.306885545,45689,INVALID RATING,Yes
+ORD-250117,45709,West,Rajasthan,Online,Accessories,Keyboard,Rohit Mehta,Existing,7,2900,0.08,1300,No,3.8,West,Online,20300,18676,9100,9576,0.512743628,45689,OK,Yes
+ORD-250118,45708,West ,Maharashtra,Partner,Services,Installation,Karan Patel,Existing,2,7300,0.1,3000,No,4.5,West,Partner,14600,13140,6000,7140,0.543378995,45689,OK,Yes
+ORD-250119,45701,West,Gujarat,DIRECT,Technology,Wireless Headset,,Existing,2,6600,0.08,3800,No,3.7,West,Direct,13200,12144,7600,4544,0.374176548,45689,MISSING SALESPERSON,Yes
+ORD-250120,45712,West,Rajasthan,Online,Technology,Laptop Dock,Emily Chen,New,2,12300,0.1,8200,Yes,3.9,West,Online,24600,22140,16400,5740,0.259259259,45689,OK,Yes
+ORD-250121,45719,North,Delhi,Online,Accessories,Keyboard,Daniel Reed,Existing,8,2850,0.08,1300,No,4.6,North,Online,22800,20976,10400,10576,0.504195271,45717,OK,Yes
+ORD-250122,45741,North,Punjab,Online,Technology,Laptop Dock,Daniel Reed,Existing,4,12500,0.08,8200,No,4.2,North,Online,50000,46000,32800,13200,0.286956522,45717,OK,Yes
+ORD-250123,45722, north ,Haryana,Reseller,Technology,24-inch Monitor,Meera Shah,Existing,4,18350,0.12,13200,No,3.4,North,Partner,73400,64592,52800,11792,0.182561308,45717,OK,Yes
+ORD-250124,45733,North,Delhi,Online,Services,Installation,Meera Shah,Existing,2,7350,0.12,3000,No,3.8,North,Online,14700,12936,6000,6936,0.536178108,45717,OK,Yes
+ORD-250125,45719,North,Delhi,PARTNER,Accessories,Keyboard,Meera Shah,New,2,2800,0.1,1300,No,4.5,North,Partner,5600,5040,2600,2440,0.484126984,45717,OK,Yes
+ORD-250126,45736,North,Punjab,Online,Technology,Laptop Dock,Meera Shah,Existing,1,12650,0.05,8200,Yes,2.1,North,Online,12650,12017.5,8200,3817.5,0.317661743,45717,OK,Yes
+ORD-250127,45732,North,Haryana,Direct,Furniture,Standing Desk,Meera Shah,Existing,2,37400,0.05,25000,No,4,North,Direct,74800,71060,50000,21060,0.296369265,45717,OK,Yes
+ORD-250128,45741,NORTH,Delhi,Partner,Accessories,Mouse,Aisha Khan,Existing,9,1650,0.1,650,No,4.3,North,Partner,14850,13365,5850,7515,0.562289562,45717,OK,Yes
+ORD-250129,45718,North,Punjab,Direct,Accessories,Webcam,Aisha Khan,Existing,6,4900,0.08,2400,No,3.8,North,Direct,29400,27048,14400,12648,0.467613132,45717,OK,Yes
+ORD-250130,45737, north ,Punjab,Partner,Furniture,Ergonomic Chair,Meera Shah,Existing,1,22550,0.15,13500,No,3.6,North,Partner,22550,19167.5,13500,5667.5,0.295682796,45717,OK,Yes
+ORD-250131,45729,North,Delhi,Direct,Accessories,Webcam,Meera Shah,New,1,4700,0,2400,Yes,1.8,North,Direct,4700,4700,2400,2300,0.489361702,45717,OK,Yes
+ORD-250132,45721,North,Haryana,Online,Furniture,Ergonomic Chair,Aisha Khan,New,1,22300,0.1,13500,No,4.7,North,Online,22300,20070,13500,6570,0.32735426,45717,OK,Yes
+ORD-250133,45741,N,Haryana,PARTNER,Accessories,Webcam,Aisha Khan,Existing,7,4900,0.1,2400,Yes,4.4,North,Partner,34300,30870,16800,14070,0.455782313,45717,OK,Yes
+ORD-250134,45733,North,Haryana,Direct,Accessories,Keyboard,Aisha Khan,Existing,5,2850,0.03,1300,No,4.2,North,Direct,14250,13822.5,6500,7322.5,0.529752216,45717,OK,Yes
+ORD-250135,45741,North,Delhi,Partner,Accessories,Mouse,Meera Shah,Existing,12,1650,0.15,650,No,4.2,North,Partner,19800,16830,7800,9030,0.536541889,45717,OK,Yes
+ORD-250136,45739,South,Karnataka,Online,Furniture,Ergonomic Chair,Ravi Kumar,Existing,1,21850,0.05,13500,No,3.9,South,Online,21850,20757.5,13500,7257.5,0.349632663,45717,OK,Yes
+ORD-250137,45729,South,Karnataka,Direct Sales,Services,Installation,John Mathew,Existing,2,7700,0.03,3000,No,4.4,South,Direct,15400,14938,6000,8938,0.598339805,45717,OK,Yes
+ORD-250138,45724,South,Telangana,Direct,Accessories,Keyboard,Ravi Kumar,Existing,11,2750,0.05,1300,No,3.9,South,Direct,30250,28737.5,14300,14437.5,0.502392344,45717,OK,Yes
+ORD-250139,45728,South,Tamil Nadu,Online,Furniture,Standing Desk,Priya Nair,Existing,3,38550,0.12,25000,No,4.6,South,Online,115650,101772,75000,26772,0.263058602,45717,OK,Yes
+ORD-250140,45730,South,Tamil Nadu,Online,Accessories,Mouse,John Mathew,Existing,18,1600,0.12,650,Yes,3.4,South,Online,28800,25344,11700,13644,0.538352273,45717,OK,Yes
+ORD-250141,45744,South,Tamil Nadu,Direct,Furniture,Storage Cabinet,John Mathew,Existing,1,26450,0.05,17500,No,5,South,Direct,26450,25127.5,17500,7627.5,0.303551885,45717,OK,Yes
+ORD-250142,45733,SOUTH,Tamil Nadu,Partner,Furniture,Standing Desk,John Mathew,Existing,1,37550,0.1,25000,No,3.9,South,Partner,37550,33795,25000,8795,0.260245598,45717,OK,Yes
+ORD-250143,45741,South,Telangana, online ,Accessories,Keyboard,Ravi Kumar,New,13,2750,0.12,1300,No,3.9,South,Online,35750,31460,16900,14560,0.462809917,45717,OK,Yes
+ORD-250144,45723,South,Karnataka,Partner,Technology,Wireless Headset,Ravi Kumar,Existing,3,6600,0.08,3800,No,4.4,South,Partner,19800,18216,11400,6816,0.374176548,45717,OK,Yes
+ORD-250145,45739,SOUTH,Tamil Nadu,Direct,Furniture,Ergonomic Chair,John Mathew,Existing,3,22600,0.05,13500,No,4.5,South,Direct,67800,64410,40500,23910,0.37121565,45717,OK,Yes
+ORD-250146,45723,South,Karnataka,Online,Accessories,Mouse,Ravi Kumar,Existing,4,1600,0.08,650,Yes,2.5,South,Online,6400,5888,2600,3288,0.558423913,45717,OK,Yes
+ORD-250147,45721,South ,Tamil Nadu,Online,Technology,24-inch Monitor,John Mathew,Existing,4,18500,0.08,13200,No,5,South,Online,74000,68080,52800,15280,0.224441833,45717,OK,Yes
+ORD-250148,45735,South,Karnataka,Direct,Services,Installation,Ravi Kumar,Existing,2,7450,0.05,3000,No,3.7,South,Direct,14900,14155,6000,8155,0.576121512,45717,OK,Yes
+ORD-250149,45727,South,Telangana,Direct,Services,Support Plan,Ravi Kumar,New,3,11700,0.05,2800,No,5,South,Direct,35100,33345,8400,24945,0.748088169,45717,OK,Yes
+ORD-250150,45745,South,Telangana,ONLINE,Technology,Wireless Headset,John Mathew,Existing,1,6550,0.08,3800,No,3.7,South,Online,6550,6026,3800,2226,0.36939927,45717,OK,Yes
+ORD-250151,45742,East,West Bengal,Direct,Technology,24-inch Monitor,Arjun Sen,Existing,1,17950,0.05,13200,No,3.9,East,Direct,17950,17052.5,13200,3852.5,0.225919953,45717,OK,Yes
+ORD-250152,45730,East,Odisha,Online,Technology,Wireless Headset,Neha Bose,New,1,6500,0.05,3800,No,4.4,East,Online,6500,6175,3800,2375,0.384615385,45717,OK,Yes
+ORD-250153,45720,EAST,Odisha,Online,Furniture,Ergonomic Chair,Neha Bose,Existing,1,21950,0.05,13500,No,4.7,East,Online,21950,20852.5,13500,7352.5,0.352595612,45717,OK,Yes
+ORD-250154,45717,EAST,West Bengal,ONLINE,Accessories,Keyboard,Arjun Sen,Existing,9,2850,0.15,1300,No,4.8,East,Online,25650,21802.5,11700,10102.5,0.463364293,45717,OK,Yes
+ORD-250155,45746,East,Assam,Online,Technology,24-inch Monitor,Neha Bose,Existing,1,18050,0.08,13200,No,4,East,Online,18050,16606,13200,3406,0.205106588,45717,OK,Yes
+ORD-250156,45733,East,West Bengal,Partner,Furniture,Standing Desk,Arjun Sen,New,2,39000,0.1,25000,No,4.2,East,Partner,78000,70200,50000,20200,0.287749288,45717,OK,Yes
+ORD-250157,45723,East,West Bengal,Online,Technology,Wireless Headset,Sara Ali,New,1,6600,0.1,3800,No,4.1,East,Online,6600,5940,3800,2140,0.36026936,45717,OK,Yes
+ORD-250158,45727,East,Assam,Online,Technology,Wireless Headset,Sara Ali,New,1,6600,0.05,3800,No,4.4,East,Online,6600,6270,3800,2470,0.393939394,45717,OK,Yes
+ORD-250159,45729,East,Assam,Direct,Services,Installation,Sara Ali,Existing,2,7600,0,3000,No,4.1,East,Direct,15200,15200,6000,9200,0.605263158,45717,OK,Yes
+ORD-250160,45746,EAST,Assam,Partner,Technology,Wireless Headset,Arjun Sen,Existing,4,6400,0.18,3800,No,4.5,East,Partner,25600,20992,15200,5792,0.275914634,45717,OK,Yes
+ORD-250161,45725,EAST,Assam,Online,Furniture,Storage Cabinet,Sara Ali,Existing,2,26600,0.08,17500,No,4.5,East,Online,53200,48944,35000,13944,0.284897025,45717,OK,Yes
+ORD-250162,45731,E,Assam,Partner,Technology,Wireless Headset,Neha Bose,Existing,4,6450,0.08,3800,No,4.5,East,Partner,25800,23736,15200,8536,0.359622514,45717,OK,Yes
+ORD-250163,45732,East,Assam,Partner,Technology,Wireless Headset,Arjun Sen,Existing,2,6400,0.12,3800,No,4.7,East,Partner,12800,11264,7600,3664,0.325284091,45717,OK,Yes
+ORD-250164,45723,East,Odisha,Reseller,Furniture,Standing Desk,Neha Bose,Existing,3,38400,0.08,25000,No,4.5,East,Partner,115200,105984,75000,30984,0.292346014,45717,OK,Yes
+ORD-250165,45733,East,West Bengal,Online,Furniture,Ergonomic Chair,Sara Ali,New,1,22500,0.05,13500,No,4.1,East,Online,22500,21375,13500,7875,0.368421053,45717,OK,Yes
+ORD-250166,45743,West,Rajasthan,Direct Sales,Furniture,Storage Cabinet,Rohit Mehta,Existing,3,25450,0.03,17500,No,4.4,West,Direct,76350,74059.5,52500,21559.5,0.291110526,45717,OK,Yes
+ORD-250167,45718,WEST,Gujarat,Partner,Technology,Laptop Dock,Rohit Mehta,Existing,2,12150,0.15,8200,No,3.8,West,Partner,24300,20655,16400,4255,0.206003389,45717,OK,Yes
+ORD-250168,45746,West,Maharashtra, online ,Technology,Laptop Dock,Rohit Mehta,Existing,3,12850,0.12,8200,Yes,3.4,West,Online,38550,33924,24600,9324,0.274849664,45717,OK,Yes
+ORD-250169,45730,WEST,Rajasthan,Online,Technology,Laptop Dock,Karan Patel,New,1,12500,0.08,8200,No,4.4,West,Online,12500,11500,8200,3300,0.286956522,45717,OK,Yes
+ORD-250170,45742,West,Rajasthan,Partner,Services,Installation,Rohit Mehta,New,2,7650,0.1,3000,No,4,West,Partner,15300,13770,6000,7770,0.564270153,45717,OK,Yes
+ORD-250171,45724,West,Maharashtra,Direct Sales,Furniture,Storage Cabinet,Rohit Mehta,Existing,1,25250,0.03,17500,No,4.3,West,Direct,25250,24492.5,17500,6992.5,0.28549556,45717,OK,Yes
+ORD-250172,45719,West,Gujarat,Online,Furniture,Ergonomic Chair,Karan Patel,Existing,3,21550,0.05,13500,No,3.8,West,Online,64650,61417.5,40500,20917.5,0.340578825,45717,OK,Yes
+ORD-250173,45724,West,Gujarat,Direct,Accessories,Keyboard,Karan Patel,New,10,2800,0.05,1300,No,4.1,West,Direct,28000,26600,13000,13600,0.511278195,45717,OK,Yes
+ORD-250174,45744,West,Maharashtra,Direct,Accessories,Mouse,Rohit Mehta,Existing,9,1650,0,650,No,4.6,West,Direct,14850,14850,5850,9000,0.606060606,45717,OK,Yes
+ORD-250175,45724,W,Rajasthan,Online,Furniture,Storage Cabinet,Rohit Mehta,Existing,1,26000,0.12,17500,No,3.9,West,Online,26000,22880,17500,5380,0.23513986,45717,OK,Yes
+ORD-250176,45719,West,Rajasthan,Direct,Accessories,Webcam,Karan Patel,New,5,4900,0.03,2400,No,4.4,West,Direct,24500,23765,12000,11765,0.495055754,45717,OK,Yes
+ORD-250177,45735,West,Gujarat,Direct,Accessories,Mouse,Karan Patel,Existing,10,1600,0,650,No,4,West,Direct,16000,16000,6500,9500,0.59375,45717,OK,Yes
+ORD-250178,45726,West,Gujarat,Online,Accessories,Webcam,Rohit Mehta,Existing,3,4700,0.1,2400,No,3.3,West,Online,14100,12690,7200,5490,0.432624113,45717,OK,Yes
+ORD-250179,45719,West,Gujarat,ONLINE,Technology,Laptop Dock,Karan Patel,Existing,3,12600,0.1,8200,No,4.2,West,Online,37800,34020,24600,9420,0.276895944,45717,OK,Yes
+ORD-250180,45734,West,Maharashtra,Reseller,Furniture,Standing Desk,Emily Chen,New,2,37900,0.08,25000,No,3.3,West,Partner,75800,69736,50000,19736,0.28301021,45717,OK,Yes
+ORD-250181,45771,North,Haryana,Direct,Technology,24-inch Monitor,Meera Shah,New,2,17500,0.08,13200,No,4.8,North,Direct,35000,32200,26400,5800,0.180124224,45748,OK,Yes
+ORD-250182,45777,North,Haryana, online ,Technology,Wireless Headset,Aisha Khan,New,1,6500,0.12,3800,No,5,North,Online,6500,5720,3800,1920,0.335664336,45748,OK,Yes
+ORD-250183,45766, north ,Delhi,E-commerce,Technology,Wireless Headset,Meera Shah,Existing,6,6400,0.12,3800,Yes,3.8,North,Online,38400,33792,22800,10992,0.325284091,45748,OK,Yes
+ORD-250184,45762,North,Punjab,Online,Accessories,Mouse,Daniel Reed,Existing,3,1600,0.1,650,No,3.6,North,Online,4800,4320,1950,2370,0.548611111,45748,OK,Yes
+ORD-250185,45761, north ,Delhi,Partner,Services,Support Plan,Daniel Reed,Existing,1,12150,0.12,2800,No,4.3,North,Partner,12150,10692,2800,7892,0.73812196,45748,OK,Yes
+ORD-250186,45765,North,Delhi,Online,Furniture,Ergonomic Chair,Daniel Reed,Existing,3,22350,0.12,13500,No,3.7,North,Online,67050,59004,40500,18504,0.313605857,45748,OK,Yes
+ORD-250187,45766,North,Delhi,Partner,Services,Support Plan,Daniel Reed,Existing,4,12300,0.12,2800,No,4.5,North,Partner,49200,43296,11200,32096,0.741315595,45748,OK,Yes
+ORD-250188,45757,North,Punjab,Partner,Furniture,Standing Desk,Aisha Khan,Existing,2,37650,0.15,25000,No,4.2,North,Partner,75300,64005,50000,14005,0.21881103,45748,OK,Yes
+ORD-250189,45757,North,Haryana,Direct,Accessories,Webcam,Meera Shah,New,4,4900,0.05,2400,No,4.9,North,Direct,19600,18620,9600,9020,0.484425349,45748,OK,Yes
+ORD-250190,45777,North,Delhi,Online,Services,Installation,Aisha Khan,New,5,7600,0.35,3000,No,3.4,North,Online,38000,24700,15000,9700,0.392712551,45748,HIGH DISCOUNT,Yes
+ORD-250191,45756,North,Delhi,Direct,Furniture,Ergonomic Chair,Meera Shah,Existing,2,22050,0.05,13500,No,4.3,North,Direct,44100,41895,27000,14895,0.355531686,45748,OK,Yes
+ORD-250192,45764, north ,Delhi,E-commerce,Accessories,Keyboard,Aisha Khan,Existing,2,2750,0.08,1300,No,3.7,North,Online,5500,5060,2600,2460,0.486166008,45748,OK,Yes
+ORD-250193,45772, north ,Delhi,Reseller,Furniture,Storage Cabinet,Meera Shah,Existing,2,25350,0.08,17500,No,4.1,North,Partner,50700,46644,35000,11644,0.249635537,45748,OK,Yes
+ORD-250194,45755,NORTH,Delhi,Partner,Technology,Wireless Headset,Aisha Khan,Existing,7,6500,0.15,3800,No,4,North,Partner,45500,38675,26600,12075,0.312217195,45748,OK,Yes
+ORD-250195,45774,North,Punjab,Online,Services,Support Plan,Aisha Khan,New,3,11800,0.12,2800,No,4.3,North,Online,35400,31152,8400,22752,0.730354391,45748,OK,Yes
+ORD-250196,45753,South,Telangana,Partner,Technology,Laptop Dock,Ravi Kumar,Existing,2,12850,0.15,8200,No,3.9,South,Partner,25700,21845,16400,5445,0.249256123,45748,OK,Yes
+ORD-250197,45761,South,Tamil Nadu,Direct,Accessories,Keyboard,,New,13,2800,0.05,1300,No,4.8,South,Direct,36400,34580,16900,17680,0.511278195,45748,MISSING SALESPERSON,Yes
+ORD-250198,45762,SOUTH,Telangana,Direct,Accessories,Webcam,Ravi Kumar,New,3,4700,0.08,2400,No,4.6,South,Direct,14100,12972,7200,5772,0.444958372,45748,OK,Yes
+ORD-250199,45752,South ,Karnataka,Direct,Accessories,Keyboard,Priya Nair,Existing,4,2750,0.08,1300,No,4.1,South,Direct,11000,10120,5200,4920,0.486166008,45748,OK,Yes
+ORD-250200,45773,South,Telangana,Online,Furniture,Standing Desk,Priya Nair,New,1,37900,0.08,25000,Yes,3.2,South,Online,37900,34868,25000,9868,0.28301021,45748,OK,Yes
+ORD-250201,45762,S,Telangana, online ,Technology,Laptop Dock,John Mathew,New,2,12850,0.1,8200,No,4.3,South,Online,25700,23130,16400,6730,0.290964116,45748,OK,Yes
+ORD-250202,45755,South,Tamil Nadu,Online,Technology,Laptop Dock,Ravi Kumar,Existing,2,12550,0.08,8200,Yes,2.9,South,Online,25100,23092,16400,6692,0.289797332,45748,OK,Yes
+ORD-250203,45756,S,Tamil Nadu,Partner,Technology,24-inch Monitor,John Mathew,New,3,18100,0.12,13200,Yes,3.6,South,Partner,54300,47784,39600,8184,0.171270718,45748,OK,Yes
+ORD-250204,45758,SOUTH,Karnataka, online ,Accessories,Mouse,Ravi Kumar,Existing,17,1550,0.1,650,No,5,South,Online,26350,23715,11050,12665,0.534050179,45748,OK,Yes
+ORD-250205,45777,S,Karnataka, online ,Technology,Wireless Headset,John Mathew,Existing,2,6400,0.12,3800,No,4.2,South,Online,12800,11264,7600,3664,0.325284091,45748,OK,Yes
+ORD-250206,45749,South,Karnataka,Direct Sales,Services,Support Plan,John Mathew,Existing,1,12100,0.03,2800,No,4.1,South,Direct,12100,11737,2800,8937,0.761438187,45748,OK,Yes
+ORD-250207,45759,South,Karnataka,Online,Accessories,Mouse,John Mathew,Existing,16,1600,0.08,650,No,4.7,South,Online,25600,23552,10400,13152,0.558423913,45748,OK,Yes
+ORD-250208,45753,South,Telangana,Partner,Technology,Wireless Headset,John Mathew,Existing,2,6700,0.12,3800,No,4.3,South,Partner,13400,11792,7600,4192,0.355495251,45748,OK,Yes
+ORD-250209,45758,South ,Tamil Nadu,Partner,Services,Support Plan,Priya Nair,Existing,4,12100,0.18,2800,No,4.4,South,Partner,48400,39688,11200,28488,0.717798831,45748,OK,Yes
+ORD-250210,45751,South,Telangana,Direct,Technology,Wireless Headset,Priya Nair,Existing,2,6550,0.05,3800,No,4.3,South,Direct,13100,12445,7600,4845,0.389312977,45748,OK,Yes
+ORD-250211,45763,East,Odisha,Partner,Furniture,Ergonomic Chair,Arjun Sen,Existing,3,22150,0.12,13500,No,3.8,East,Partner,66450,58476,40500,17976,0.307408167,45748,OK,Yes
+ORD-250212,45756, east ,West Bengal, online ,Furniture,Ergonomic Chair,Arjun Sen,Existing,2,22450,0.1,13500,No,4.1,East,Online,44900,40410,27000,13410,0.331848552,45748,OK,Yes
+ORD-250213,45767,East,Odisha,Partner,Furniture,Standing Desk,Neha Bose,New,2,38250,0.1,25000,No,4.4,East,Partner,76500,68850,50000,18850,0.273783588,45748,OK,Yes
+ORD-250214,45776,East,Odisha,DIRECT,Accessories,Keyboard,Arjun Sen,Existing,3,2750,0.03,1300,No,4.2,East,Direct,8250,8002.5,3900,4102.5,0.512652296,45748,OK,Yes
+ORD-250215,45767,East,West Bengal,Online,Accessories,Keyboard,Neha Bose,New,9,2750,0.1,1300,No,3.9,East,Online,24750,22275,11700,10575,0.474747475,45748,OK,Yes
+ORD-250216,45756,East,Assam,DIRECT,Furniture,Standing Desk,Neha Bose,Existing,3,38500,0.08,25000,No,3.8,East,Direct,115500,106260,75000,31260,0.294184077,45748,OK,Yes
+ORD-250217,45766,EAST,Assam,Online,Furniture,Standing Desk,Neha Bose,Existing,2,36950,0.15,25000,No,3.5,East,Online,73900,62815,50000,12815,0.204011781,45748,OK,Yes
+ORD-250218,45776,East,Odisha,Online,Technology,24-inch Monitor,Sara Ali,New,1,18300,0.08,13200,No,3.9,East,Online,18300,16836,13200,3636,0.215965788,45748,OK,Yes
+ORD-250219,45767,EAST,Assam,Online,Accessories,Keyboard,Sara Ali,Existing,6,2850,0.08,1300,No,3.9,East,Online,17100,15732,7800,7932,0.504195271,45748,OK,Yes
+ORD-250220,45768,East,West Bengal,Online,Accessories,Keyboard,Neha Bose,Existing,4,2750,0.1,1300,No,3.7,East,Online,11000,9900,5200,4700,0.474747475,45748,OK,Yes
+ORD-250221,45775,East,Odisha,Online,Technology,Laptop Dock,Sara Ali,Existing,5,12200,0.12,8200,No,4.6,East,Online,61000,53680,41000,12680,0.236214605,45748,OK,Yes
+ORD-250222,45773,EAST,Assam,Direct,Technology,24-inch Monitor,Sara Ali,Existing,2,18300,0.03,13200,No,4,East,Direct,36600,35502,26400,9102,0.256379922,45748,OK,Yes
+ORD-250223,45765,East,Odisha, direct ,Furniture,Storage Cabinet,Sara Ali,New,2,25900,0,17500,No,4.7,East,Direct,51800,51800,35000,16800,0.324324324,45748,OK,Yes
+ORD-250224,45753,East,West Bengal,Reseller,Accessories,Mouse,Neha Bose,Existing,7,1600,0.1,650,No,3.4,East,Partner,11200,10080,4550,5530,0.548611111,45748,OK,Yes
+ORD-250225,45769,East,Odisha,DIRECT,Furniture,Ergonomic Chair,Arjun Sen,New,3,22150,0.05,13500,No,4.4,East,Direct,66450,63127.5,40500,22627.5,0.35844125,45748,OK,Yes
+ORD-250226,45755,West,Gujarat,Online,Furniture,Ergonomic Chair,Rohit Mehta,Existing,1,21550,0.08,13500,No,4,West,Online,21550,19826,13500,6326,0.319075961,45748,OK,Yes
+ORD-250227,45749,West ,Maharashtra,Direct,Services,Support Plan,Emily Chen,Existing,4,11900,0.08,2800,No,3.9,West,Direct,47600,43792,11200,32592,0.744245524,45748,OK,Yes
+ORD-250228,45767,West,Gujarat,Online,Furniture,Standing Desk,Rohit Mehta,New,2,38200,0.08,25000,No,4,West,Online,76400,70288,50000,20288,0.28864102,45748,OK,Yes
+ORD-250229,45776,West,Rajasthan,Online,Accessories,Webcam,Rohit Mehta,New,4,4850,0.1,2400,No,4.1,West,Online,19400,17460,9600,7860,0.450171821,45748,OK,Yes
+ORD-250230,45760,W,Gujarat,Partner,Furniture,Ergonomic Chair,Karan Patel,New,3,21700,0.08,13500,No,3.8,West,Partner,65100,59892,40500,19392,0.323782809,45748,OK,Yes
+ORD-250231,45761,West,Rajasthan,Direct,Technology,24-inch Monitor,Emily Chen,Existing,2,17650,0.03,13200,No,4.6,West,Direct,35300,34241,26400,7841,0.22899448,45748,OK,Yes
+ORD-250232,45764,W,Maharashtra,Direct Sales,Accessories,Webcam,Karan Patel,Existing,2,4850,0,2400,No,3.3,West,Direct,9700,9700,4800,4900,0.505154639,45748,OK,Yes
+ORD-250233,45756,West,Rajasthan,Direct,Services,Installation,Rohit Mehta,Existing,4,7400,0,3000,No,4.1,West,Direct,29600,29600,12000,17600,0.594594595,45748,OK,Yes
+ORD-250234,45766,West ,Rajasthan,Online,Technology,Wireless Headset,Karan Patel,New,2,6550,0.15,3800,No,3.8,West,Online,13100,11135,7600,3535,0.317467445,45748,OK,Yes
+ORD-250235,45754,West,Rajasthan,Direct,Accessories,Keyboard,Emily Chen,Existing,3,2700,0.03,1300,No,4.4,West,Direct,8100,7857,3900,3957,0.503627339,45748,OK,Yes
+ORD-250236,45767,West,Rajasthan,E-commerce,Furniture,Ergonomic Chair,Karan Patel,Existing,1,21700,0.05,13500,Yes,2.4,West,Online,21700,20615,13500,7115,0.345137036,45748,OK,Yes
+ORD-250237,45768,West,Rajasthan,Online,Accessories,Webcam,Karan Patel,Existing,5,4800,0.1,2400,No,3.9,West,Online,24000,21600,12000,9600,0.444444444,45748,OK,Yes
+ORD-250238,45765,West,Rajasthan,Direct Sales,Technology,Wireless Headset,Karan Patel,Existing,5,6600,0.05,3800,No,4.3,West,Direct,33000,31350,19000,12350,0.393939394,45748,OK,Yes
+ORD-250239,45771,West,Gujarat,Online,Technology,24-inch Monitor,Emily Chen,Existing,3,18350,0.05,13200,Yes,1.8,West,Online,55050,52297.5,39600,12697.5,0.242793633,45748,OK,Yes
+ORD-250240,45775,West,Maharashtra,E-commerce,Services,Support Plan,Rohit Mehta,Existing,2,12350,0.1,2800,No,3.5,West,Online,24700,22230,5600,16630,0.748088169,45748,OK,Yes
+ORD-250241,45795,North,Delhi,Online,Furniture,Ergonomic Chair,Daniel Reed,Existing,2,22400,0.1,13500,No,4.6,North,Online,44800,40320,27000,13320,0.330357143,45778,OK,Yes
+ORD-250242,45783,North,Punjab,ONLINE,Accessories,Keyboard,Meera Shah,New,6,2900,0.08,1300,No,3.6,North,Online,17400,16008,7800,8208,0.512743628,45778,OK,Yes
+ORD-250243,45806,North,Delhi, direct ,Furniture,Storage Cabinet,Aisha Khan,New,1,26500,0,17500,No,4.4,North,Direct,26500,26500,17500,9000,0.339622642,45778,OK,Yes
+ORD-250244,45793,North,Delhi,Online,Furniture,Standing Desk,Daniel Reed,Existing,1,37200,0.12,25000,No,4.1,North,Online,37200,32736,25000,7736,0.236314761,45778,OK,Yes
+ORD-250245,45804,North,Haryana,Partner,Services,Support Plan,Aisha Khan,New,1,11650,0.12,2800,No,4.3,North,Partner,11650,10252,2800,7452,0.72688256,45778,OK,Yes
+ORD-250246,45801,North,Punjab,Partner,Technology,Wireless Headset,Meera Shah,New,3,6650,0.15,3800,No,3.6,North,Partner,19950,16957.5,11400,5557.5,0.327731092,45778,OK,Yes
+ORD-250247,45778,North,Punjab,Online,Furniture,Ergonomic Chair,Meera Shah,Existing,1,21450,0.05,13500,No,3.7,North,Online,21450,20377.5,13500,6877.5,0.337504601,45778,OK,Yes
+ORD-250248,45788,North,Haryana,Online,Accessories,Webcam,Daniel Reed,Existing,5,4900,0.1,2400,No,4.3,North,Online,24500,22050,12000,10050,0.455782313,45778,OK,Yes
+ORD-250249,45778,North,Haryana,Direct,Furniture,Storage Cabinet,Aisha Khan,New,3,25250,0.03,17500,No,3.5,North,Direct,75750,73477.5,52500,20977.5,0.28549556,45778,OK,Yes
+ORD-250250,45780,North,Delhi,Online,Technology,Laptop Dock,Daniel Reed,Existing,3,12650,0.12,8200,No,4,North,Online,37950,33396,24600,8796,0.263384837,45778,OK,Yes
+ORD-250251,45796, north ,Punjab,Direct,Services,Installation,Meera Shah,Existing,5,7650,0.03,3000,No,3.1,North,Direct,38250,37102.5,15000,22102.5,0.595714574,45778,OK,Yes
+ORD-250252,45799,North,Delhi,Online,Furniture,Storage Cabinet,Aisha Khan,Existing,1,26450,0.15,17500,Yes,2.7,North,Online,26450,22482.5,17500,4982.5,0.221616813,45778,OK,Yes
+ORD-250253,45786,North,Punjab,E-commerce,Services,Installation,Aisha Khan,Existing,3,7600,0.08,3000,No,3.9,North,Online,22800,20976,9000,11976,0.570938215,45778,OK,Yes
+ORD-250254,45801, north ,Haryana,Direct Sales,Accessories,Webcam,Aisha Khan,Existing,9,4750,0.03,2400,No,4.1,North,Direct,42750,41467.5,21600,19867.5,0.479110147,45778,OK,Yes
+ORD-250255,45798,North,Haryana,E-commerce,Technology,24-inch Monitor,Aisha Khan,Existing,1,17900,0.08,13200,No,4.1,North,Online,17900,16468,13200,3268,0.19844547,45778,OK,Yes
+ORD-250256,45786,South,Tamil Nadu, direct ,Furniture,Storage Cabinet,John Mathew,New,2,25900,0,17500,No,4.3,South,Direct,51800,51800,35000,16800,0.324324324,45778,OK,Yes
+ORD-250257,45804,South,Karnataka, online ,Accessories,Keyboard,Ravi Kumar,Existing,12,2750,0.08,1300,No,4.1,South,Online,33000,30360,15600,14760,0.486166008,45778,OK,Yes
+ORD-250258,45805,South,Tamil Nadu,Partner,Technology,Wireless Headset,Ravi Kumar,Existing,8,6300,0.08,3800,No,4,South,Partner,50400,46368,30400,15968,0.344375431,45778,OK,Yes
+ORD-250259,45803,South ,Tamil Nadu,E-commerce,Furniture,Ergonomic Chair,Ravi Kumar,Existing,5,21850,0.05,13500,No,3.6,South,Online,109250,103787.5,67500,36287.5,0.349632663,45778,OK,Yes
+ORD-250260,45790,South,Telangana,Direct,Technology,Wireless Headset,John Mathew,Existing,8,6700,0,3800,No,4.2,South,Direct,53600,53600,30400,23200,0.432835821,45778,OK,Yes
+ORD-250261,45800,SOUTH,Karnataka,Direct,Furniture,Storage Cabinet,Priya Nair,New,3,26050,0.08,17500,No,3.5,South,Direct,78150,71898,52500,19398,0.269798882,45778,OK,Yes
+ORD-250262,45784,South,Telangana,Direct,Technology,Wireless Headset,Priya Nair,Existing,7,6350,0.03,3800,No,4.6,South,Direct,44450,43116.5,26600,16516.5,0.383066807,45778,OK,Yes
+ORD-250263,45807,South,Karnataka,Partner,Technology,24-inch Monitor,Priya Nair,Existing,1,17850,0.1,13200,No,4,South,Partner,17850,16065,13200,2865,0.178338002,45778,OK,Yes
+ORD-250264,45789,South ,Telangana,Direct,Furniture,Storage Cabinet,John Mathew,Existing,1,25650,0.05,17500,No,0,South,Direct,25650,24367.5,17500,6867.5,0.281830307,45778,INVALID RATING,Yes
+ORD-250265,45782,South,Tamil Nadu,Direct,Accessories,Keyboard,Ravi Kumar,Existing,9,2750,0.05,1300,No,4.1,South,Direct,24750,23512.5,11700,11812.5,0.502392344,45778,OK,Yes
+ORD-250266,45791,South,Telangana,Online,Furniture,Standing Desk,Priya Nair,New,2,38800,0.05,25000,Yes,2.5,South,Online,77600,73720,50000,23720,0.321758003,45778,OK,Yes
+ORD-250267,45795,South,Telangana,Online,Furniture,Storage Cabinet,Priya Nair,Existing,2,25850,0.08,17500,No,3.6,South,Online,51700,47564,35000,12564,0.264149357,45778,OK,Yes
+ORD-250268,45804,S,Tamil Nadu,Partner,Technology,24-inch Monitor,John Mathew,New,2,17900,0.08,13200,No,4.7,South,Partner,35800,32936,26400,6536,0.19844547,45778,OK,Yes
+ORD-250269,45781,South,Tamil Nadu,ONLINE,Technology,24-inch Monitor,Priya Nair,Existing,2,18400,0.08,13200,No,4.2,South,Online,36800,33856,26400,7456,0.220226843,45778,OK,Yes
+ORD-250270,45792,South,Karnataka,Direct,Services,Support Plan,Ravi Kumar,New,1,11950,0.03,2800,No,4.5,South,Direct,11950,11591.5,2800,8791.5,0.758443687,45778,OK,Yes
+ORD-250271,45795,East,Odisha,Direct,Accessories,Webcam,Sara Ali,Existing,6,4700,0,2400,No,4.2,East,Direct,28200,28200,14400,13800,0.489361702,45778,OK,Yes
+ORD-250272,45808,EAST,Assam,Direct,Accessories,Mouse,Sara Ali,Existing,10,1600,0.03,650,No,4.1,East,Direct,16000,15520,6500,9020,0.581185567,45778,OK,Yes
+ORD-250273,45784, east ,West Bengal,Reseller,Furniture,Standing Desk,Arjun Sen,Existing,2,37300,0.08,25000,No,4.3,East,Partner,74600,68632,50000,18632,0.271476862,45778,OK,Yes
+ORD-250274,45778,East,Assam,Online,Technology,Wireless Headset,Neha Bose,Existing,1,6600,0.15,3800,No,3.8,East,Online,6600,5610,3800,1810,0.322638146,45778,OK,Yes
+ORD-250275,45782,East,Odisha,E-commerce,Services,Support Plan,Neha Bose,Existing,4,11950,0.4,2800,No,4.1,East,Online,47800,28680,11200,17480,0.609483961,45778,HIGH DISCOUNT,Yes
+ORD-250276,45787,East,Odisha,Online,Furniture,Storage Cabinet,Neha Bose,Existing,2,26250,0.15,17500,No,4,East,Online,52500,44625,35000,9625,0.215686275,45778,OK,Yes
+ORD-250277,45801,East,Assam,Direct Sales,Accessories,Keyboard,Neha Bose,New,3,2750,0.08,1300,Yes,2.6,East,Direct,8250,7590,3900,3690,0.486166008,45778,OK,Yes
+ORD-250278,45802,East,Odisha,Online,Services,Installation,Neha Bose,Existing,5,7350,0.12,3000,Yes,2.2,East,Online,36750,32340,15000,17340,0.536178108,45778,OK,Yes
+ORD-250279,45802,EAST,Assam,Online,Furniture,Standing Desk,Arjun Sen,New,1,38700,0.12,25000,No,4.1,East,Online,38700,34056,25000,9056,0.265914964,45778,OK,Yes
+ORD-250280,45795,East,Assam,Online,Furniture,Standing Desk,Arjun Sen,Existing,3,37850,0.08,25000,No,4.9,East,Online,113550,104466,75000,29466,0.282063064,45778,OK,Yes
+ORD-250281,45799,E,Odisha, direct ,Technology,Laptop Dock,Arjun Sen,Existing,5,12400,0.03,8200,No,4.7,East,Direct,62000,60140,41000,19140,0.318257399,45778,OK,Yes
+ORD-250282,45800, east ,Assam,PARTNER,Services,Installation,Neha Bose,Existing,2,7700,0.1,3000,No,4.1,East,Partner,15400,13860,6000,7860,0.567099567,45778,OK,Yes
+ORD-250283,45796,East,Odisha,Online,Furniture,Storage Cabinet,Sara Ali,Existing,1,25350,0.12,17500,Yes,2.3,East,Online,25350,22308,17500,4808,0.215528062,45778,OK,Yes
+ORD-250284,45802,EAST,Odisha,Online,Accessories,Mouse,Neha Bose,Existing,9,1600,0.1,650,No,4,East,Online,14400,12960,5850,7110,0.548611111,45778,OK,Yes
+ORD-250285,45798, east ,Assam,Direct,Technology,24-inch Monitor,Sara Ali,Existing,4,18350,0.05,13200,No,4.2,East,Direct,73400,69730,52800,16930,0.242793633,45778,OK,Yes
+ORD-250286,45787,West,Gujarat,DIRECT,Technology,Laptop Dock,Karan Patel,Existing,3,12450,0.05,8200,No,4.3,West,Direct,37350,35482.5,24600,10882.5,0.306700486,45778,OK,Yes
+ORD-250287,45781,West,Gujarat,Online,Technology,Wireless Headset,Karan Patel,Existing,1,6450,0.08,3800,No,3.2,West,Online,6450,5934,3800,2134,0.359622514,45778,OK,Yes
+ORD-250288,45785,West,Gujarat,Online,Services,Installation,Karan Patel,New,4,7300,0.12,3000,No,4.5,West,Online,29200,25696,12000,13696,0.533001245,45778,OK,Yes
+ORD-250289,45788,West,Gujarat,Direct,Accessories,Keyboard,Rohit Mehta,New,3,2900,0.05,1300,No,3.9,West,Direct,8700,8265,3900,4365,0.528130672,45778,OK,Yes
+ORD-250290,45785,West,Rajasthan,E-commerce,Technology,24-inch Monitor,Rohit Mehta,Existing,2,18150,0.15,13200,No,4.3,West,Online,36300,30855,26400,4455,0.144385027,45778,OK,Yes
+ORD-250291,45788,West,Gujarat,Direct,Accessories,Mouse,Rohit Mehta,Existing,10,1600,0.03,650,No,3.8,West,Direct,16000,15520,6500,9020,0.581185567,45778,OK,Yes
+ORD-250292,45788,West,Rajasthan,E-commerce,Furniture,Storage Cabinet,Emily Chen,New,1,26500,0.05,17500,No,4.5,West,Online,26500,25175,17500,7675,0.304865938,45778,OK,Yes
+ORD-250293,45797,West,Maharashtra,Direct,Technology,Laptop Dock,Rohit Mehta,Existing,4,12650,0,8200,Yes,2.8,West,Direct,50600,50600,32800,17800,0.351778656,45778,OK,Yes
+ORD-250294,45807,West,Rajasthan,ONLINE,Furniture,Storage Cabinet,Rohit Mehta,Existing,1,26250,0.1,17500,No,4.2,West,Online,26250,23625,17500,6125,0.259259259,45778,OK,Yes
+ORD-250295,45794,West,Gujarat,DIRECT,Technology,Laptop Dock,Karan Patel,Existing,1,12750,0.05,8200,Yes,3.1,West,Direct,12750,12112.5,8200,3912.5,0.323013416,45778,OK,Yes
+ORD-250296,45795,West,Maharashtra,Online,Furniture,Ergonomic Chair,Rohit Mehta,Existing,4,21500,0.05,13500,No,3.6,West,Online,86000,81700,54000,27700,0.339045288,45778,OK,Yes
+ORD-250297,45808,West,Maharashtra,Direct,Accessories,Webcam,Rohit Mehta,New,8,4700,0,2400,No,3.5,West,Direct,37600,37600,19200,18400,0.489361702,45778,OK,Yes
+ORD-250298,45803,West,Maharashtra, online ,Accessories,Keyboard,Emily Chen,Existing,9,2800,0.05,1300,Yes,2.7,West,Online,25200,23940,11700,12240,0.511278195,45778,OK,Yes
+ORD-250299,45788,West,Rajasthan,Direct,Technology,Wireless Headset,Rohit Mehta,Existing,3,6450,0.05,3800,No,4.1,West,Direct,19350,18382.5,11400,6982.5,0.379844961,45778,OK,Yes
+ORD-250300,45783,West,Maharashtra,Online,Technology,Wireless Headset,Rohit Mehta,Existing,6,6450,0.12,3800,No,3.9,West,Online,38700,34056,22800,11256,0.330514447,45778,OK,Yes
+ORD-250301,45818,North,Delhi,Direct Sales,Accessories,Mouse,Meera Shah,Existing,5,1650,0,650,No,3.9,North,Direct,8250,8250,3250,5000,0.606060606,45809,OK,Yes
+ORD-250302,45838,North,Delhi,Direct,Furniture,Storage Cabinet,Aisha Khan,Existing,3,25550,0.03,17500,No,3.9,North,Direct,76650,74350.5,52500,21850.5,0.293885044,45809,OK,Yes
+ORD-250303,45821,North,Haryana,Partner,Accessories,Mouse,Meera Shah,New,16,1550,0.08,650,No,3.7,North,Partner,24800,22816,10400,12416,0.544179523,45809,OK,Yes
+ORD-250304,45829,North,Delhi, partner ,Furniture,Standing Desk,Aisha Khan,New,3,38300,0.1,25000,No,4.1,North,Partner,114900,103410,75000,28410,0.274731651,45809,OK,Yes
+ORD-250305,45836,North,Haryana,Partner,Accessories,Mouse,Daniel Reed,Existing,5,1550,0.12,650,No,4.7,North,Partner,7750,6820,3250,3570,0.523460411,45809,OK,Yes
+ORD-250306,45813,North,Punjab,Direct,Technology,24-inch Monitor,Meera Shah,New,4,17750,0.03,13200,No,4.4,North,Direct,71000,68870,52800,16070,0.233338173,45809,OK,Yes
+ORD-250307,45829,NORTH,Delhi,E-commerce,Furniture,Standing Desk,Meera Shah,Existing,2,38250,0.05,25000,No,4.1,North,Online,76500,72675,50000,22675,0.312005504,45809,OK,Yes
+ORD-250308,45815,North,Punjab,Direct,Technology,24-inch Monitor,Daniel Reed,Existing,3,17800,0.05,13200,No,4.2,North,Direct,53400,50730,39600,11130,0.219396807,45809,OK,Yes
+ORD-250309,45838,North,Punjab,Partner,Furniture,Standing Desk,Daniel Reed,Existing,3,37450,0.12,25000,No,5,North,Partner,112350,98868,75000,23868,0.241412793,45809,OK,Yes
+ORD-250310,45835,North,Delhi,E-commerce,Technology,Laptop Dock,Daniel Reed,Existing,2,12350,0.1,8200,No,3.8,North,Online,24700,22230,16400,5830,0.26225821,45809,OK,Yes
+ORD-250311,45814,North,Haryana,Direct,Technology,Wireless Headset,Aisha Khan,Existing,6,6350,0.08,3800,No,3.8,North,Direct,38100,35052,22800,12252,0.34953783,45809,OK,Yes
+ORD-250312,45817,North,Haryana,Direct Sales,Furniture,Storage Cabinet,Daniel Reed,New,2,25600,0,17500,No,4.6,North,Direct,51200,51200,35000,16200,0.31640625,45809,OK,Yes
+ORD-250313,45828,North,Haryana,Online,Furniture,Ergonomic Chair,Daniel Reed,Existing,1,22550,0.12,13500,No,4,North,Online,22550,19844,13500,6344,0.31969361,45809,OK,Yes
+ORD-250314,45829,North,Delhi,Direct,Accessories,Keyboard,Daniel Reed,New,3,2750,0,1300,No,4.1,North,Direct,8250,8250,3900,4350,0.527272727,45809,OK,Yes
+ORD-250315,45811,North,Haryana,Online,Technology,Laptop Dock,Aisha Khan,New,4,12700,0.05,8200,No,3.7,North,Online,50800,48260,32800,15460,0.320348114,45809,OK,Yes
+ORD-250316,45823,South,Tamil Nadu,PARTNER,Furniture,Ergonomic Chair,Ravi Kumar,Existing,2,22450,0.1,13500,No,4.4,South,Partner,44900,40410,27000,13410,0.331848552,45809,OK,Yes
+ORD-250317,45838,South,Karnataka,Online,Services,Support Plan,John Mathew,Existing,2,11950,0.12,2800,No,3.8,South,Online,23900,21032,5600,15432,0.733739064,45809,OK,Yes
+ORD-250318,45813,South,Karnataka,DIRECT,Furniture,Ergonomic Chair,John Mathew,Existing,5,21350,0.08,13500,No,4,South,Direct,106750,98210,67500,30710,0.312697281,45809,OK,Yes
+ORD-250319,45813,South,Tamil Nadu,Online,Technology,Wireless Headset,Priya Nair,Existing,5,6550,0.12,3800,No,4.1,South,Online,32750,28820,19000,9820,0.3407356,45809,OK,Yes
+ORD-250320,45831,South,Tamil Nadu,Online,Accessories,Webcam,John Mathew,Existing,1,4750,0.1,2400,No,4.1,South,Online,4750,4275,2400,1875,0.438596491,45809,OK,Yes
+ORD-250321,45825,South,Karnataka,Online,Technology,24-inch Monitor,Priya Nair,Existing,4,17650,0.08,13200,Yes,2.9,South,Online,70600,64952,52800,12152,0.187092006,45809,OK,Yes
+ORD-250322,45820,South ,Karnataka,Online,Technology,Laptop Dock,John Mathew,New,2,12400,0.08,8200,No,4.3,South,Online,24800,22816,16400,6416,0.281206171,45809,OK,Yes
+ORD-250323,45821,South,Telangana,Online,Accessories,Keyboard,Ravi Kumar,Existing,4,2800,0.1,1300,No,3.8,South,Online,11200,10080,5200,4880,0.484126984,45809,OK,Yes
+ORD-250324,45817,South,Karnataka, partner ,Accessories,Mouse,John Mathew,Existing,6,1600,0.12,650,No,4.8,South,Partner,9600,8448,3900,4548,0.538352273,45809,OK,Yes
+ORD-250325,45837,South,Telangana,PARTNER,Technology,24-inch Monitor,Priya Nair,Existing,4,17950,0.12,13200,No,4.1,South,Partner,71800,63184,52800,10384,0.164345404,45809,OK,Yes
+ORD-250326,45827,South,Tamil Nadu,Online,Accessories,Keyboard,Ravi Kumar,Existing,7,2750,0.1,1300,No,4.6,South,Online,19250,17325,9100,8225,0.474747475,45809,OK,Yes
+ORD-250327,45829,SOUTH,Karnataka,Partner,Accessories,Mouse,John Mathew,Existing,19,1600,0.1,650,No,4.7,South,Partner,30400,27360,12350,15010,0.548611111,45809,OK,Yes
+ORD-250328,45810,South,Tamil Nadu,Direct,Furniture,Standing Desk,John Mathew,Existing,1,37900,0.03,25000,No,5,South,Direct,37900,36763,25000,11763,0.319968447,45809,OK,Yes
+ORD-250329,45819,South ,Karnataka,Online,Services,Installation,John Mathew,New,1,7700,0.08,3000,No,4,South,Online,7700,7084,3000,4084,0.576510446,45809,OK,Yes
+ORD-250330,45834,South,Telangana,Direct,Furniture,Storage Cabinet,John Mathew,Existing,4,25550,0.03,17500,No,4.2,South,Direct,102200,99134,70000,29134,0.293885044,45809,OK,Yes
+ORD-250331,45819,East,West Bengal,Online,Furniture,Standing Desk,Sara Ali,Existing,2,37100,0.1,25000,No,4.3,East,Online,74200,66780,50000,16780,0.251272836,45809,OK,Yes
+ORD-250332,45824,East,Assam,Direct,Furniture,Storage Cabinet,Sara Ali,Existing,3,25500,0,17500,No,4,East,Direct,76500,76500,52500,24000,0.31372549,45809,OK,Yes
+ORD-250333,45812,East,Assam,Direct,Furniture,Standing Desk,Neha Bose,Existing,3,38200,0.03,25000,No,5,East,Direct,114600,111162,75000,36162,0.325309008,45809,OK,Yes
+ORD-250334,45830,East,Odisha,Direct,Technology,Laptop Dock,Neha Bose,Existing,5,12150,0.03,8200,No,4.6,East,Direct,60750,58927.5,41000,17927.5,0.304229774,45809,OK,Yes
+ORD-250335,45833,East,Assam,Reseller,Services,Support Plan,Neha Bose,Existing,1,12150,0.12,2800,No,4.8,East,Partner,12150,10692,2800,7892,0.73812196,45809,OK,Yes
+ORD-250336,45822,East,West Bengal,Direct,Technology,Laptop Dock,Neha Bose,Existing,5,12450,0.05,8200,No,4,East,Direct,62250,59137.5,41000,18137.5,0.306700486,45809,OK,Yes
+ORD-250337,45817,E,Assam,Partner,Services,Support Plan,Arjun Sen,New,5,12200,0.12,2800,No,4,East,Partner,61000,53680,14000,39680,0.739195231,45809,OK,Yes
+ORD-250338,45827,East,Odisha,Direct,Furniture,Standing Desk,Sara Ali,New,2,38750,0.05,25000,No,4.4,East,Direct,77500,73625,50000,23625,0.320882852,45809,OK,Yes
+ORD-250339,45831,East,Assam,ONLINE,Services,Installation,Neha Bose,Existing,1,7500,0.08,3000,No,4.4,East,Online,7500,6900,3000,3900,0.565217391,45809,OK,Yes
+ORD-250340,45837, east ,Odisha,Direct,Technology,Wireless Headset,Neha Bose,Existing,4,6400,0.05,3800,No,4.6,East,Direct,25600,24320,15200,9120,0.375,45809,OK,Yes
+ORD-250341,45819,East,West Bengal,ONLINE,Technology,Laptop Dock,Neha Bose,Existing,3,12450,0.08,8200,Yes,1.9,East,Online,37350,34362,24600,9762,0.284092893,45809,OK,Yes
+ORD-250342,45824,East,West Bengal,Online,Furniture,Storage Cabinet,Neha Bose,New,1,26700,0.1,17500,No,3.7,East,Online,26700,24030,17500,6530,0.271743654,45809,OK,Yes
+ORD-250343,45827,East,Odisha,Partner,Furniture,Standing Desk,Sara Ali,Existing,1,37600,0.15,25000,No,4.2,East,Partner,37600,31960,25000,6960,0.217772215,45809,OK,Yes
+ORD-250344,45838,East,Assam,Online,Technology,24-inch Monitor,Arjun Sen,Existing,4,18250,0.08,13200,No,4.3,East,Online,73000,67160,52800,14360,0.213817749,45809,OK,Yes
+ORD-250345,45817,East,Odisha,Direct,Technology,24-inch Monitor,Sara Ali,Existing,1,17750,0.03,13200,No,4.8,East,Direct,17750,17217.5,13200,4017.5,0.233338173,45809,OK,Yes
+ORD-250346,45825,West,Maharashtra,Partner,Technology,Wireless Headset,Emily Chen,Existing,1,6500,0.15,3800,No,3.9,West,Partner,6500,5525,3800,1725,0.312217195,45809,OK,Yes
+ORD-250347,45814,West,Maharashtra,Partner,Furniture,Ergonomic Chair,Karan Patel,New,4,21850,0.12,13500,No,4.7,West,Partner,87400,76912,54000,22912,0.297898897,45809,OK,Yes
+ORD-250348,45826,West,Maharashtra,DIRECT,Furniture,Storage Cabinet,Emily Chen,New,2,25800,0,17500,No,3.9,West,Direct,51600,51600,35000,16600,0.321705426,45809,OK,Yes
+ORD-250349,45810,West,Rajasthan,PARTNER,Furniture,Storage Cabinet,Karan Patel,New,3,26500,0.12,17500,No,3.9,West,Partner,79500,69960,52500,17460,0.249571184,45809,OK,Yes
+ORD-250350,45831,West,Maharashtra,Direct,Accessories,Webcam,Rohit Mehta,Existing,2,4750,0.08,2400,No,3.6,West,Direct,9500,8740,4800,3940,0.450800915,45809,OK,Yes
+ORD-250351,45829,West,Maharashtra, online ,Furniture,Standing Desk,Emily Chen,New,1,37000,0.08,25000,No,3.4,West,Online,37000,34040,25000,9040,0.265569918,45809,OK,Yes
+ORD-250352,45810,West,Rajasthan,Partner,Furniture,Standing Desk,Karan Patel,Existing,2,38100,0.12,25000,No,4,West,Partner,76200,67056,50000,17056,0.254354569,45809,OK,Yes
+ORD-250353,45823,West,Rajasthan,E-commerce,Furniture,Standing Desk,Karan Patel,Existing,2,38900,0.15,25000,No,3.8,West,Online,77800,66130,50000,16130,0.243913504,45809,OK,Yes
+ORD-250354,45831,W,Maharashtra,Direct,Services,Support Plan,Karan Patel,Existing,2,11950,0.05,2800,No,3.9,West,Direct,23900,22705,5600,17105,0.753358291,45809,OK,Yes
+ORD-250355,45830,W,Gujarat,Online,Services,Installation,Emily Chen,Existing,4,7600,0.1,3000,No,3.4,West,Online,30400,27360,12000,15360,0.561403509,45809,OK,Yes
+ORD-250356,45814,West,Maharashtra,E-commerce,Accessories,Keyboard,Rohit Mehta,Existing,5,2850,0.08,1300,No,3.8,West,Online,14250,13110,6500,6610,0.504195271,45809,OK,Yes
+ORD-250357,45827,West,Maharashtra,DIRECT,Technology,24-inch Monitor,Emily Chen,New,2,17600,0,13200,No,4,West,Direct,35200,35200,26400,8800,0.25,45809,OK,Yes
+ORD-250358,45819,West,Rajasthan,Online,Furniture,Standing Desk,Karan Patel,Existing,3,36900,0.12,25000,No,3.6,West,Online,110700,97416,75000,22416,0.230105937,45809,OK,Yes
+ORD-250359,45821,West,Maharashtra,Partner,Furniture,Standing Desk,Rohit Mehta,Existing,1,38650,0.15,25000,No,4.8,West,Partner,38650,32852.5,25000,7852.5,0.239022905,45809,OK,Yes
+ORD-250360,45838,WEST,Maharashtra,Online,Accessories,Keyboard,Karan Patel,New,10,2850,0.1,1300,No,3.9,West,Online,28500,25650,13000,12650,0.493177388,45809,OK,Yes
+ORD-250361,45856,North,Haryana,Partner,Accessories,Mouse,Daniel Reed,New,6,1600,0.08,650,No,4.9,North,Partner,9600,8832,3900,4932,0.558423913,45839,OK,Yes
+ORD-250362,45861,North,Haryana,Direct,Technology,24-inch Monitor,Aisha Khan,Existing,4,17700,0.05,13200,No,3.7,North,Direct,70800,67260,52800,14460,0.214986619,45839,OK,Yes
+ORD-250363,45845,North,Delhi,Direct Sales,Services,Installation,Meera Shah,Existing,4,7600,0,3000,No,4.2,North,Direct,30400,30400,12000,18400,0.605263158,45839,OK,Yes
+ORD-250364,45846,North,Haryana,Online,Technology,24-inch Monitor,Meera Shah,Existing,3,18150,0.08,13200,No,4.3,North,Online,54450,50094,39600,10494,0.209486166,45839,OK,Yes
+ORD-250365,45869,North,Haryana,Direct,Accessories,Mouse,Aisha Khan,New,14,1650,0,650,No,5,North,Direct,23100,23100,9100,14000,0.606060606,45839,OK,Yes
+ORD-250366,45862,N,Haryana,PARTNER,Furniture,Standing Desk,Aisha Khan,New,2,38100,0.08,25000,No,3.2,North,Partner,76200,70104,50000,20104,0.286773936,45839,OK,Yes
+ORD-250367,45868,North,Punjab,Online,Technology,Wireless Headset,Meera Shah,New,2,6650,0.15,3800,Yes,1.7,North,Online,13300,11305,7600,3705,0.327731092,45839,OK,Yes
+ORD-250368,45860,North,Punjab,ONLINE,Furniture,Storage Cabinet,Daniel Reed,New,2,25350,0.05,17500,No,4.5,North,Online,50700,48165,35000,13165,0.273331257,45839,OK,Yes
+ORD-250369,45853,N,Delhi,Online,Technology,Wireless Headset,Aisha Khan,Existing,5,6300,0.08,3800,Yes,2,North,Online,31500,28980,19000,9980,0.344375431,45839,OK,Yes
+ORD-250370,45850,North,Punjab,Direct,Furniture,Standing Desk,Aisha Khan,Existing,2,37200,0.03,25000,No,4.3,North,Direct,74400,72168,50000,22168,0.307172154,45839,OK,Yes
+ORD-250371,45847,North,Punjab,Online,Services,Support Plan,Daniel Reed,Existing,2,11950,0.05,2800,No,3.8,North,Online,23900,22705,5600,17105,0.753358291,45839,OK,Yes
+ORD-250372,45843, north ,Delhi,Direct,Services,Installation,Meera Shah,Existing,5,7550,0.03,3000,No,3.8,North,Direct,37750,36617.5,15000,21617.5,0.590359801,45839,OK,Yes
+ORD-250373,45855,North,Delhi,E-commerce,Technology,Wireless Headset,Aisha Khan,New,1,6300,0.08,3800,No,3.4,North,Online,6300,5796,3800,1996,0.344375431,45839,OK,Yes
+ORD-250374,45867,N,Delhi,Direct,Accessories,Keyboard,Meera Shah,Existing,9,2800,0.03,1300,No,4.8,North,Direct,25200,24444,11700,12744,0.521354934,45839,OK,Yes
+ORD-250375,45855,North,Delhi,Direct,Services,Support Plan,Meera Shah,New,3,12350,0.03,2800,No,4.8,North,Direct,37050,35938.5,8400,27538.5,0.766267373,45839,OK,Yes
+ORD-250376,45860,South,Karnataka,DIRECT,Furniture,Ergonomic Chair,Ravi Kumar,Existing,5,21550,0.05,13500,Yes,1.6,South,Direct,107750,102362.5,67500,34862.5,0.340578825,45839,OK,Yes
+ORD-250377,45856,South,Tamil Nadu, online ,Accessories,Webcam,Priya Nair,Existing,5,4700,0.1,2400,No,3.7,South,Online,23500,21150,12000,9150,0.432624113,45839,OK,Yes
+ORD-250378,45846,South,Karnataka,ONLINE,Accessories,Mouse,Ravi Kumar,New,4,1650,0.08,650,No,3.6,South,Online,6600,6072,2600,3472,0.571805007,45839,OK,Yes
+ORD-250379,45841,South ,Karnataka,Online,Technology,Wireless Headset,John Mathew,New,7,6350,0.12,3800,No,4.5,South,Online,44450,39116,26600,12516,0.319971367,45839,OK,Yes
+ORD-250380,45861,SOUTH,Telangana,Direct,Accessories,Keyboard,Priya Nair,Existing,13,2800,0.05,1300,No,4.2,South,Direct,36400,34580,16900,17680,0.511278195,45839,OK,Yes
+ORD-250381,45843,South,Tamil Nadu,Direct,Technology,Laptop Dock,,New,5,12200,0,8200,Yes,1.8,South,Direct,61000,61000,41000,20000,0.327868852,45839,MISSING SALESPERSON,Yes
+ORD-250382,45858,South,Karnataka,Online,Accessories,Webcam,John Mathew,Existing,1,4850,0.08,2400,Yes,2.5,South,Online,4850,4462,2400,2062,0.462124608,45839,OK,Yes
+ORD-250383,45852,South,Tamil Nadu,Partner,Furniture,Standing Desk,John Mathew,Existing,4,37850,0.15,25000,No,3.7,South,Partner,151400,128690,100000,28690,0.222938845,45839,OK,Yes
+ORD-250384,45839,S,Tamil Nadu,Online,Services,Support Plan,John Mathew,Existing,1,11650,0.12,2800,No,4.3,South,Online,11650,10252,2800,7452,0.72688256,45839,OK,Yes
+ORD-250385,45866,South,Tamil Nadu,PARTNER,Accessories,Keyboard,John Mathew,Existing,2,2800,0.15,1300,No,4.3,South,Partner,5600,4760,2600,2160,0.453781513,45839,OK,Yes
+ORD-250386,45861,South,Karnataka,Direct,Technology,Wireless Headset,John Mathew,Existing,7,6600,0,3800,No,4.4,South,Direct,46200,46200,26600,19600,0.424242424,45839,OK,Yes
+ORD-250387,45855,S,Karnataka,Online,Technology,Wireless Headset,John Mathew,Existing,5,6450,0.05,3800,No,3.7,South,Online,32250,30637.5,19000,11637.5,0.379844961,45839,OK,Yes
+ORD-250388,45853,South,Telangana,DIRECT,Accessories,Keyboard,John Mathew,Existing,7,2750,0.05,1300,No,4.6,South,Direct,19250,18287.5,9100,9187.5,0.502392344,45839,OK,Yes
+ORD-250389,45851,South ,Tamil Nadu,ONLINE,Furniture,Ergonomic Chair,Priya Nair,Existing,2,21400,0.05,13500,Yes,1.9,South,Online,42800,40660,27000,13660,0.335956714,45839,OK,Yes
+ORD-250390,45851,South,Tamil Nadu, online ,Services,Installation,John Mathew,New,6,7450,0.1,3000,No,4.8,South,Online,44700,40230,18000,22230,0.552572707,45839,OK,Yes
+ORD-250391,45866,East,Odisha,E-commerce,Furniture,Storage Cabinet,Arjun Sen,New,3,26050,0.1,17500,No,3.7,East,Online,78150,70335,52500,17835,0.25357219,45839,OK,Yes
+ORD-250392,45853,East,West Bengal,Partner,Technology,Wireless Headset,Sara Ali,Existing,6,6350,0.1,3800,No,3.8,East,Partner,38100,34290,22800,11490,0.335083115,45839,OK,Yes
+ORD-250393,45861,East,Odisha,Partner,Technology,24-inch Monitor,Neha Bose,Existing,5,17900,0.15,13200,No,4.8,East,Partner,89500,76075,66000,10075,0.132435097,45839,OK,Yes
+ORD-250394,45844,East,West Bengal,Partner,Accessories,Webcam,Sara Ali,New,3,4700,0.1,2400,No,4.5,East,Partner,14100,12690,7200,5490,0.432624113,45839,OK,Yes
+ORD-250395,45861,East,Assam,Direct,Technology,Laptop Dock,Arjun Sen,Existing,3,12500,0,8200,No,2.9,East,Direct,37500,37500,24600,12900,0.344,45839,OK,Yes
+ORD-250396,45862,EAST,Odisha,Online,Services,Installation,Neha Bose,New,3,7700,0.08,3000,No,3.9,East,Online,23100,21252,9000,12252,0.576510446,45839,OK,Yes
+ORD-250397,45857,East,Odisha,PARTNER,Furniture,Ergonomic Chair,Sara Ali,Existing,2,21850,0.08,13500,No,4.2,East,Partner,43700,40204,27000,13204,0.328425032,45839,OK,Yes
+ORD-250398,45843,East,Assam, online ,Services,Support Plan,Neha Bose,Existing,3,11700,0.12,2800,Yes,3.5,East,Online,35100,30888,8400,22488,0.728049728,45839,OK,Yes
+ORD-250399,45851,East,Assam,Online,Technology,24-inch Monitor,Neha Bose,Existing,1,17800,0.08,13200,No,4.3,East,Online,17800,16376,13200,3176,0.193942355,45839,OK,Yes
+ORD-250400,45840,East,West Bengal, online ,Furniture,Standing Desk,Neha Bose,Existing,2,37600,0.15,25000,No,4.8,East,Online,75200,63920,50000,13920,0.217772215,45839,OK,Yes
+ORD-250401,45864,East,Assam,Partner,Accessories,Mouse,Sara Ali,Existing,5,1600,0.08,650,No,4.9,East,Partner,8000,7360,3250,4110,0.558423913,45839,OK,Yes
+ORD-250402,45860,East,Assam,ONLINE,Services,Support Plan,Arjun Sen,Existing,1,11650,0.12,2800,Yes,3.7,East,Online,11650,10252,2800,7452,0.72688256,45839,OK,Yes
+ORD-250403,45864,East,Odisha,Online,Services,Support Plan,Sara Ali,New,3,11900,0.08,2800,No,4.7,East,Online,35700,32844,8400,24444,0.744245524,45839,OK,Yes
+ORD-250404,45855,E,Odisha,Direct,Accessories,Webcam,Neha Bose,New,6,4650,0,2400,Yes,1.7,East,Direct,27900,27900,14400,13500,0.483870968,45839,OK,Yes
+ORD-250405,45860, east ,Odisha,Partner,Furniture,Standing Desk,Neha Bose,Existing,1,38900,0.1,25000,Yes,2.6,East,Partner,38900,35010,25000,10010,0.285918309,45839,OK,Yes
+ORD-250406,45857,West,Rajasthan,Direct,Accessories,Keyboard,Emily Chen,Existing,7,2850,0.05,1300,No,4.4,West,Direct,19950,18952.5,9100,9852.5,0.519852262,45839,OK,Yes
+ORD-250407,45868,WEST,Rajasthan,Partner,Furniture,Ergonomic Chair,Rohit Mehta,Existing,2,21500,0.15,13500,No,4,West,Partner,43000,36550,27000,9550,0.26128591,45839,OK,Yes
+ORD-250408,45842,West,Maharashtra,Online,Accessories,Webcam,Karan Patel,Existing,4,4900,0.05,2400,No,4.3,West,Online,19600,18620,9600,9020,0.484425349,45839,OK,Yes
+ORD-250409,45839,West,Maharashtra,DIRECT,Furniture,Standing Desk,Rohit Mehta,New,2,37200,0.05,25000,Yes,2.2,West,Direct,74400,70680,50000,20680,0.292586304,45839,OK,Yes
+ORD-250410,45848,West,Gujarat,Direct,Accessories,Webcam,Karan Patel,New,2,4850,0.05,2400,No,3.8,West,Direct,9700,9215,4800,4415,0.479110147,45839,OK,Yes
+ORD-250411,45851,West,Maharashtra,Partner,Accessories,Keyboard,Rohit Mehta,Existing,2,2850,0.08,1300,No,3.7,West,Partner,5700,5244,2600,2644,0.504195271,45839,OK,Yes
+ORD-250412,45858,W,Maharashtra, online ,Accessories,Keyboard,Rohit Mehta,Existing,2,2750,0.15,1300,No,4.4,West,Online,5500,4675,2600,2075,0.443850267,45839,OK,Yes
+ORD-250413,45844,West,Rajasthan,Online,Services,Installation,Emily Chen,New,4,7350,0.15,3000,Yes,2.6,West,Online,29400,24990,12000,12990,0.519807923,45839,OK,Yes
+ORD-250414,45839,WEST,Maharashtra, online ,Furniture,Ergonomic Chair,Emily Chen,Existing,1,22500,0.12,13500,No,3.2,West,Online,22500,19800,13500,6300,0.318181818,45839,OK,Yes
+ORD-250415,45868,West,Gujarat,Direct,Furniture,Storage Cabinet,Emily Chen,New,2,25650,0,17500,No,4,West,Direct,51300,51300,35000,16300,0.317738791,45839,OK,Yes
+ORD-250416,45854,West,Maharashtra,Online,Furniture,Storage Cabinet,Emily Chen,Existing,2,25350,0.1,17500,Yes,2.1,West,Online,50700,45630,35000,10630,0.232960771,45839,OK,Yes
+ORD-250417,45844,West,Gujarat,Partner,Accessories,Webcam,Emily Chen,Existing,1,4800,0.12,2400,No,3.9,West,Partner,4800,4224,2400,1824,0.431818182,45839,OK,Yes
+ORD-250418,45840,WEST,Maharashtra,Direct,Furniture,Ergonomic Chair,Rohit Mehta,New,2,21950,0.03,13500,No,4.2,West,Direct,43900,42583,27000,15583,0.365944156,45839,OK,Yes
+ORD-250419,45858,West,Rajasthan,Direct,Accessories,Mouse,Rohit Mehta,Existing,12,1650,0.05,650,No,3.9,West,Direct,19800,18810,7800,11010,0.585326954,45839,OK,Yes
+ORD-250420,45862,West,Gujarat,Online,Technology,Wireless Headset,Emily Chen,Existing,6,6650,0.1,3800,No,3.6,West,Online,39900,35910,22800,13110,0.365079365,45839,OK,Yes
+ORD-250421,45877,North,Punjab,Online,Services,Support Plan,Aisha Khan,New,4,12100,0.15,2800,No,4.3,North,Online,48400,41140,11200,29940,0.727758872,45870,OK,Yes
+ORD-250422,45884,North,Punjab,Direct,Accessories,Mouse,Meera Shah,Existing,18,1600,0.08,650,No,3.7,North,Direct,28800,26496,11700,14796,0.558423913,45870,OK,Yes
+ORD-250423,45886,North,Punjab, partner ,Furniture,Standing Desk,Meera Shah,Existing,2,38650,0.08,25000,No,3.9,North,Partner,77300,71116,50000,21116,0.296923337,45870,OK,Yes
+ORD-250424,45879,North,Haryana,ONLINE,Technology,Laptop Dock,Daniel Reed,Existing,1,12600,0.12,8200,No,4.4,North,Online,12600,11088,8200,2888,0.26046176,45870,OK,Yes
+ORD-250425,45893,NORTH,Haryana,Online,Technology,24-inch Monitor,Daniel Reed,New,4,18100,0.08,13200,No,4.2,North,Online,72400,66608,52800,13808,0.207302426,45870,OK,Yes
+ORD-250426,45893,North,Punjab,Direct,Technology,24-inch Monitor,Daniel Reed,Existing,1,17550,0.03,13200,Yes,3.2,North,Direct,17550,17023.5,13200,3823.5,0.224601286,45870,OK,Yes
+ORD-250427,45899,North,Punjab,E-commerce,Furniture,Ergonomic Chair,Meera Shah,Existing,1,22450,0.08,13500,No,5,North,Online,22450,20654,13500,7154,0.346373584,45870,OK,Yes
+ORD-250428,45891,North,Haryana,Direct Sales,Accessories,Webcam,Meera Shah,New,10,4900,0.05,2400,No,,North,Direct,49000,46550,24000,22550,0.484425349,45870,MISSING RATING,Yes
+ORD-250429,45895,NORTH,Haryana,Online,Furniture,Storage Cabinet,Daniel Reed,Existing,1,26750,0.12,17500,No,3.9,North,Online,26750,23540,17500,6040,0.256584537,45870,OK,Yes
+ORD-250430,45890,North,Haryana,Online,Services,Support Plan,Daniel Reed,New,2,11700,0.08,2800,No,3.8,North,Online,23400,21528,5600,15928,0.739873653,45870,OK,Yes
+ORD-250431,45885,North,Haryana,Direct Sales,Services,Support Plan,Daniel Reed,New,6,12300,0.05,2800,No,3.6,North,Direct,73800,70110,16800,53310,0.760376551,45870,OK,Yes
+ORD-250432,45873,North,Punjab,PARTNER,Furniture,Ergonomic Chair,Daniel Reed,New,3,21900,0.08,13500,No,4,North,Partner,65700,60444,40500,19944,0.329958309,45870,OK,Yes
+ORD-250433,45895,North,Haryana,Partner,Services,Support Plan,Meera Shah,Existing,4,12000,0.12,2800,No,5,North,Partner,48000,42240,11200,31040,0.734848485,45870,OK,Yes
+ORD-250434,45884,N,Delhi,Online,Furniture,Ergonomic Chair,Daniel Reed,Existing,3,22450,0.05,13500,No,3.7,North,Online,67350,63982.5,40500,23482.5,0.367014418,45870,OK,Yes
+ORD-250435,45870,N,Delhi,Direct,Furniture,Standing Desk,Daniel Reed,New,2,38300,0.03,25000,No,4.5,North,Direct,76600,74302,50000,24302,0.327070604,45870,OK,Yes
+ORD-250436,45885,South,Tamil Nadu,Partner,Technology,24-inch Monitor,Priya Nair,New,4,17900,0.15,13200,No,4.1,South,Partner,71600,60860,52800,8060,0.132435097,45870,OK,Yes
+ORD-250437,45872,South,Tamil Nadu,Direct,Services,Installation,Priya Nair,Existing,3,7450,0,3000,No,4.4,South,Direct,22350,22350,9000,13350,0.597315436,45870,OK,Yes
+ORD-250438,45881,South,Tamil Nadu,Direct,Furniture,Ergonomic Chair,Ravi Kumar,Existing,1,22600,0.05,13500,No,3.8,South,Direct,22600,21470,13500,7970,0.37121565,45870,OK,Yes
+ORD-250439,45897,South,Tamil Nadu,Direct,Furniture,Storage Cabinet,Ravi Kumar,Existing,1,26550,0.08,17500,No,4.2,South,Direct,26550,24426,17500,6926,0.283550315,45870,OK,Yes
+ORD-250440,45897,South,Karnataka, direct ,Furniture,Standing Desk,John Mathew,New,3,38900,0,25000,No,4.8,South,Direct,116700,116700,75000,41700,0.357326478,45870,OK,Yes
+ORD-250441,45885,South,Tamil Nadu,Direct Sales,Technology,24-inch Monitor,Ravi Kumar,Existing,4,17500,0.08,13200,No,4.2,South,Direct,70000,64400,52800,11600,0.180124224,45870,OK,Yes
+ORD-250442,45886,South ,Tamil Nadu,Online,Furniture,Ergonomic Chair,John Mathew,Existing,5,21900,0.05,13500,No,3.8,South,Online,109500,104025,67500,36525,0.35111752,45870,OK,Yes
+ORD-250443,45899,South,Telangana,Partner,Furniture,Ergonomic Chair,Priya Nair,New,1,21800,0.12,13500,No,3.5,South,Partner,21800,19184,13500,5684,0.296288574,45870,OK,Yes
+ORD-250444,45871,South,Karnataka,Online,Technology,Wireless Headset,Priya Nair,New,3,6500,0.12,3800,No,3.9,South,Online,19500,17160,11400,5760,0.335664336,45870,OK,Yes
+ORD-250445,45900,South,Karnataka,E-commerce,Technology,Laptop Dock,John Mathew,Existing,5,12700,0.08,8200,No,3.5,South,Online,63500,58420,41000,17420,0.298185553,45870,OK,Yes
+ORD-250446,45873,South,Karnataka,Partner,Technology,Laptop Dock,John Mathew,Existing,6,12250,0.12,8200,No,4.6,South,Partner,73500,64680,49200,15480,0.239332096,45870,OK,Yes
+ORD-250447,45900,South,Tamil Nadu,Reseller,Services,Support Plan,Priya Nair,Existing,6,12100,0.12,2800,No,4.6,South,Partner,72600,63888,16800,47088,0.73703982,45870,OK,Yes
+ORD-250448,45886,South ,Tamil Nadu,Direct Sales,Furniture,Standing Desk,Ravi Kumar,Existing,4,38100,0.05,25000,No,4.8,South,Direct,152400,144780,100000,44780,0.309296864,45870,OK,Yes
+ORD-250449,45873,South,Karnataka,Partner,Furniture,Ergonomic Chair,Priya Nair,Existing,1,22000,0.08,13500,No,3.8,South,Partner,22000,20240,13500,6740,0.333003953,45870,OK,Yes
+ORD-250450,45878,South,Telangana,Partner,Technology,24-inch Monitor,Priya Nair,Existing,3,17450,0.08,13200,No,4.5,South,Partner,52350,48162,39600,8562,0.177775009,45870,OK,Yes
+ORD-250451,45870,East,West Bengal,Direct Sales,Accessories,Keyboard,Sara Ali,Existing,5,2800,0.08,1300,No,4,East,Direct,14000,12880,6500,6380,0.495341615,45870,OK,Yes
+ORD-250452,45870,East,West Bengal,Direct,Technology,Laptop Dock,Sara Ali,New,5,12250,0.05,8200,No,4.5,East,Direct,61250,58187.5,41000,17187.5,0.29538131,45870,OK,Yes
+ORD-250453,45895,East,Odisha,Direct,Furniture,Standing Desk,Neha Bose,Existing,1,37550,0.05,25000,No,3.5,East,Direct,37550,35672.5,25000,10672.5,0.299180041,45870,OK,Yes
+ORD-250454,45874,East,Odisha,Direct,Technology,24-inch Monitor,Sara Ali,Existing,1,18300,0,13200,No,4.3,East,Direct,18300,18300,13200,5100,0.278688525,45870,OK,Yes
+ORD-250455,45895,East,Assam,Partner,Furniture,Ergonomic Chair,Arjun Sen,New,5,22050,0.12,13500,No,3.6,East,Partner,110250,97020,67500,29520,0.304267161,45870,OK,Yes
+ORD-250456,45891,East,Odisha, direct ,Furniture,Standing Desk,Sara Ali,New,4,37900,0.03,25000,No,3.5,East,Direct,151600,147052,100000,47052,0.319968447,45870,OK,Yes
+ORD-250457,45871,East,West Bengal,E-commerce,Accessories,Mouse,Neha Bose,Existing,8,1650,0.08,650,No,4.5,East,Online,13200,12144,5200,6944,0.571805007,45870,OK,Yes
+ORD-250458,45893,East,Assam,Direct,Furniture,Storage Cabinet,Neha Bose,Existing,2,26150,0.03,17500,Yes,1.8,East,Direct,52300,50731,35000,15731,0.310086535,45870,OK,Yes
+ORD-250459,45888,East,Assam,Direct,Furniture,Standing Desk,Neha Bose,Existing,4,38700,0.08,25000,No,3.7,East,Direct,154800,142416,100000,42416,0.297831704,45870,OK,Yes
+ORD-250460,45885,East,West Bengal,Direct,Technology,Laptop Dock,Neha Bose,New,4,12200,0,8200,No,4.4,East,Direct,48800,48800,32800,16000,0.327868852,45870,OK,Yes
+ORD-250461,45879,East,Assam,Online,Furniture,Storage Cabinet,Arjun Sen,Existing,1,25300,0.1,17500,No,4.4,East,Online,25300,22770,17500,5270,0.231444884,45870,OK,Yes
+ORD-250462,45874,EAST,Odisha,Direct,Furniture,Storage Cabinet,Neha Bose,New,2,25350,0.38,17500,No,4.7,East,Direct,50700,31434,35000,-3566,-0.113444041,45870,HIGH DISCOUNT,Yes
+ORD-250463,45887,E,Assam,Online,Accessories,Mouse,Neha Bose,Existing,5,1600,0.08,650,Yes,3.2,East,Online,8000,7360,3250,4110,0.558423913,45870,OK,Yes
+ORD-250464,45877, east ,Assam,Online,Accessories,Keyboard,Arjun Sen,Existing,6,2750,0.08,1300,No,4.6,East,Online,16500,15180,7800,7380,0.486166008,45870,OK,Yes
+ORD-250465,45885,East,Odisha,Online,Furniture,Standing Desk,Sara Ali,Existing,1,37850,0.08,25000,No,4,East,Online,37850,34822,25000,9822,0.282063064,45870,OK,Yes
+ORD-250466,45882,West,Gujarat,Direct,Technology,24-inch Monitor,Emily Chen,Existing,2,18000,0.03,13200,No,4.5,West,Direct,36000,34920,26400,8520,0.243986254,45870,OK,Yes
+ORD-250467,45882,West,Maharashtra,Direct,Accessories,Keyboard,Emily Chen,Existing,10,2800,0.08,1300,No,3.7,West,Direct,28000,25760,13000,12760,0.495341615,45870,OK,Yes
+ORD-250468,45875,West,Gujarat,Direct,Technology,Wireless Headset,Karan Patel,New,4,6700,0.05,3800,No,4.1,West,Direct,26800,25460,15200,10260,0.402985075,45870,OK,Yes
+ORD-250469,45870,West,Rajasthan,Online,Services,Support Plan,Rohit Mehta,Existing,3,12300,0.1,2800,No,4.1,West,Online,36900,33210,8400,24810,0.747064137,45870,OK,Yes
+ORD-250470,45896,West,Rajasthan,Online,Furniture,Ergonomic Chair,Emily Chen,Existing,3,21850,0.08,13500,No,3.9,West,Online,65550,60306,40500,19806,0.328425032,45870,OK,Yes
+ORD-250471,45899,West,Maharashtra,Direct,Accessories,Keyboard,Rohit Mehta,Existing,5,2750,0.03,1300,No,3.8,West,Direct,13750,13337.5,6500,6837.5,0.512652296,45870,OK,Yes
+ORD-250472,45872,West,Rajasthan,Direct,Furniture,Ergonomic Chair,Karan Patel,Existing,1,21650,0.08,13500,No,3.7,West,Direct,21650,19918,13500,6418,0.322221107,45870,OK,Yes
+ORD-250473,45870,West ,Gujarat,E-commerce,Accessories,Mouse,Rohit Mehta,Existing,9,1550,0.12,650,Yes,2.5,West,Online,13950,12276,5850,6426,0.523460411,45870,OK,Yes
+ORD-250474,45871,West,Maharashtra,Direct Sales,Accessories,Keyboard,Rohit Mehta,Existing,2,2700,0.08,1300,No,4.4,West,Direct,5400,4968,2600,2368,0.476650564,45870,OK,Yes
+ORD-250475,45875,West,Rajasthan,Direct,Furniture,Standing Desk,Emily Chen,New,2,37750,0.03,25000,No,3.8,West,Direct,75500,73235,50000,23235,0.317266334,45870,OK,Yes
+ORD-250476,45893,West,Rajasthan,Online,Technology,Wireless Headset,Rohit Mehta,Existing,6,6350,0.1,3800,No,4.2,West,Online,38100,34290,22800,11490,0.335083115,45870,OK,Yes
+ORD-250477,45888,West,Gujarat, online ,Accessories,Mouse,Emily Chen,Existing,14,1600,0.1,650,Yes,2.6,West,Online,22400,20160,9100,11060,0.548611111,45870,OK,Yes
+ORD-250478,45877,West,Rajasthan,Direct,Technology,24-inch Monitor,Karan Patel,Existing,3,17600,0.05,13200,No,4.3,West,Direct,52800,50160,39600,10560,0.210526316,45870,OK,Yes
+ORD-250479,45885,WEST,Gujarat,Partner,Technology,24-inch Monitor,Karan Patel,Existing,3,17750,0.08,13200,No,,West,Partner,53250,48990,39600,9390,0.19167177,45870,MISSING RATING,Yes
+ORD-250480,45895,West,Maharashtra,Online,Furniture,Storage Cabinet,Karan Patel,Existing,2,26050,0.05,17500,No,4.5,West,Online,52100,49495,35000,14495,0.292857864,45870,OK,Yes
+ORD-250481,45901,North,Haryana,Online,Furniture,Standing Desk,Meera Shah,Existing,3,37200,0.08,25000,Yes,2.7,North,Online,111600,102672,75000,27672,0.269518467,45901,OK,Yes
+ORD-250482,45915,North,Delhi,Online,Accessories,Mouse,Aisha Khan,Existing,6,1650,0.05,650,No,4,North,Online,9900,9405,3900,5505,0.585326954,45901,OK,Yes
+ORD-250483,45919,North,Haryana, partner ,Technology,24-inch Monitor,Meera Shah,Existing,1,17900,0.1,13200,No,3.8,North,Partner,17900,16110,13200,2910,0.180633147,45901,OK,Yes
+ORD-250484,45919,NORTH,Delhi,Partner,Accessories,Keyboard,Aisha Khan,Existing,9,2850,0.12,1300,No,4.2,North,Partner,25650,22572,11700,10872,0.481658692,45901,OK,Yes
+ORD-250485,45909,North,Haryana,Direct,Accessories,Keyboard,Daniel Reed,New,14,2700,0.03,1300,No,4.4,North,Direct,37800,36666,18200,18466,0.503627339,45901,OK,Yes
+ORD-250486,45920,North,Delhi,Online,Technology,Wireless Headset,Meera Shah,Existing,1,6550,0.1,3800,No,4.2,North,Online,6550,5895,3800,2095,0.35538592,45901,OK,Yes
+ORD-250487,45904,N,Haryana,Online,Furniture,Standing Desk,Daniel Reed,Existing,3,38400,0.08,25000,No,4.5,North,Online,115200,105984,75000,30984,0.292346014,45901,OK,Yes
+ORD-250488,45923,North,Delhi, partner ,Technology,Laptop Dock,Aisha Khan,Existing,2,12850,0.15,8200,No,4.5,North,Partner,25700,21845,16400,5445,0.249256123,45901,OK,Yes
+ORD-250489,45920,North,Punjab,Online,Technology,Laptop Dock,Daniel Reed,New,1,12550,0.08,8200,No,4.1,North,Online,12550,11546,8200,3346,0.289797332,45901,OK,Yes
+ORD-250490,45903,N,Punjab, partner ,Furniture,Ergonomic Chair,Daniel Reed,Existing,5,21400,0.18,13500,No,3.8,North,Partner,107000,87740,67500,20240,0.230681559,45901,OK,Yes
+ORD-250491,45927,North,Punjab,E-commerce,Furniture,Storage Cabinet,Daniel Reed,New,1,25700,0.15,17500,No,4.1,North,Online,25700,21845,17500,4345,0.19890135,45901,OK,Yes
+ORD-250492,45910,North,Delhi,Direct,Technology,Wireless Headset,Aisha Khan,Existing,2,6400,0.05,3800,No,4.3,North,Direct,12800,12160,7600,4560,0.375,45901,OK,Yes
+ORD-250493,45905,North,Delhi,Online,Technology,Wireless Headset,Daniel Reed,Existing,7,6650,0.1,3800,No,4.9,North,Online,46550,41895,26600,15295,0.365079365,45901,OK,Yes
+ORD-250494,45910,North,Punjab,ONLINE,Technology,24-inch Monitor,Daniel Reed,New,3,18200,0.08,13200,No,4,North,Online,54600,50232,39600,10632,0.211657907,45901,OK,Yes
+ORD-250495,45908,North,Haryana,Direct,Services,Support Plan,Meera Shah,Existing,2,11900,0.05,2800,No,4.4,North,Direct,23800,22610,5600,17010,0.752321981,45901,OK,Yes
+ORD-250496,45925,South,Telangana,Direct,Furniture,Ergonomic Chair,Priya Nair,Existing,3,21650,0,13500,No,,South,Direct,64950,64950,40500,24450,0.376443418,45901,MISSING RATING,Yes
+ORD-250497,45905,South ,Tamil Nadu,Online,Technology,24-inch Monitor,,New,5,17700,0.1,13200,No,4.1,South,Online,88500,79650,66000,13650,0.171374765,45901,MISSING SALESPERSON,Yes
+ORD-250498,45915,South,Telangana,Online,Technology,Wireless Headset,Priya Nair,Existing,5,6400,0.05,3800,No,4.3,South,Online,32000,30400,19000,11400,0.375,45901,OK,Yes
+ORD-250499,45921,South,Karnataka,Direct,Technology,Laptop Dock,John Mathew,Existing,5,12800,0.08,8200,No,5,South,Direct,64000,58880,41000,17880,0.303668478,45901,OK,Yes
+ORD-250500,45925,South,Telangana,Direct Sales,Accessories,Webcam,Ravi Kumar,Existing,9,4900,0.05,2400,No,3.7,South,Direct,44100,41895,21600,20295,0.484425349,45901,OK,Yes
+ORD-250501,45910,South,Karnataka,Direct,Services,Support Plan,John Mathew,Existing,5,12200,0.05,2800,No,4,South,Direct,61000,57950,14000,43950,0.758412425,45901,OK,Yes
+ORD-250502,45915,South,Karnataka,E-commerce,Accessories,Mouse,Priya Nair,New,19,1650,0.1,650,No,5,South,Online,31350,28215,12350,15865,0.562289562,45901,OK,Yes
+ORD-250503,45904,South,Tamil Nadu,Online,Technology,24-inch Monitor,John Mathew,Existing,1,18150,0.15,13200,No,3.8,South,Online,18150,15427.5,13200,2227.5,0.144385027,45901,OK,Yes
+ORD-250504,45924,South,Telangana,Direct,Accessories,Mouse,Priya Nair,Existing,9,1600,0,650,No,3.9,South,Direct,14400,14400,5850,8550,0.59375,45901,OK,Yes
+ORD-250505,45902,South,Karnataka,Partner,Technology,Laptop Dock,Priya Nair,New,6,12200,0.1,8200,No,4,South,Partner,73200,65880,49200,16680,0.253187614,45901,OK,Yes
+ORD-250506,45926,South,Telangana,Direct,Accessories,Webcam,Priya Nair,New,8,4950,0.08,2400,No,4.4,South,Direct,39600,36432,19200,17232,0.472990777,45901,OK,Yes
+ORD-250507,45918,South,Telangana,Online,Accessories,Webcam,Priya Nair,Existing,6,4850,0.08,2400,Yes,1.8,South,Online,29100,26772,14400,12372,0.462124608,45901,OK,Yes
+ORD-250508,45910,South,Telangana,Online,Services,Support Plan,Ravi Kumar,Existing,6,12050,0.08,2800,No,6,South,Online,72300,66516,16800,49716,0.74742919,45901,INVALID RATING,Yes
+ORD-250509,45914,South,Telangana,E-commerce,Furniture,Ergonomic Chair,John Mathew,Existing,3,22250,0.15,13500,No,4.5,South,Online,66750,56737.5,40500,16237.5,0.286186385,45901,OK,Yes
+ORD-250510,45919,South,Tamil Nadu,Direct,Technology,24-inch Monitor,Ravi Kumar,Existing,5,18150,0.03,13200,No,,South,Direct,90750,88027.5,66000,22027.5,0.250234302,45901,MISSING RATING,Yes
+ORD-250511,45917,East,Odisha,Direct,Furniture,Ergonomic Chair,Sara Ali,Existing,2,22100,0.05,13500,No,4.4,East,Direct,44200,41990,27000,14990,0.356989759,45901,OK,Yes
+ORD-250512,45901,E,Odisha,Reseller,Furniture,Standing Desk,Neha Bose,Existing,4,38350,0.08,25000,No,4.2,East,Partner,153400,141128,100000,41128,0.291423389,45901,OK,Yes
+ORD-250513,45924,E,West Bengal,Direct,Accessories,Keyboard,Sara Ali,Existing,5,2700,0.03,1300,No,3.7,East,Direct,13500,13095,6500,6595,0.503627339,45901,OK,Yes
+ORD-250514,45921,E,Assam, direct ,Furniture,Storage Cabinet,,Existing,2,26050,0.05,17500,No,4.3,East,Direct,52100,49495,35000,14495,0.292857864,45901,MISSING SALESPERSON,Yes
+ORD-250515,45915,East,Odisha,Direct Sales,Accessories,Webcam,Sara Ali,Existing,5,4800,0.08,2400,No,4.2,East,Direct,24000,22080,12000,10080,0.456521739,45901,OK,Yes
+ORD-250516,45924,EAST,Odisha,Online,Technology,Wireless Headset,Neha Bose,Existing,2,6350,0.08,3800,No,4.3,East,Online,12700,11684,7600,4084,0.34953783,45901,OK,Yes
+ORD-250517,45913,EAST,Odisha,Partner,Services,Installation,Arjun Sen,Existing,5,7300,0.18,3000,No,4.2,East,Partner,36500,29930,15000,14930,0.498830605,45901,OK,Yes
+ORD-250518,45907,East,Odisha,Direct,Accessories,Keyboard,Arjun Sen,New,7,2800,0.03,1300,No,3.7,East,Direct,19600,19012,9100,9912,0.521354934,45901,OK,Yes
+ORD-250519,45907,East,Odisha,Partner,Accessories,Mouse,Arjun Sen,New,10,1600,0.08,650,No,3.9,East,Partner,16000,14720,6500,8220,0.558423913,45901,OK,Yes
+ORD-250520,45920,East,Odisha, online ,Accessories,Mouse,Sara Ali,Existing,6,1600,0.1,650,No,4.3,East,Online,9600,8640,3900,4740,0.548611111,45901,OK,Yes
+ORD-250521,45919,East,Odisha,Direct,Furniture,Ergonomic Chair,Arjun Sen,New,4,22550,0.03,13500,No,4.6,East,Direct,90200,87494,54000,33494,0.382814822,45901,OK,Yes
+ORD-250522,45916,East,Assam,Partner,Technology,24-inch Monitor,Neha Bose,Existing,2,17900,0.08,13200,No,4.3,East,Partner,35800,32936,26400,6536,0.19844547,45901,OK,Yes
+ORD-250523,45904,East,Assam,Direct,Technology,Laptop Dock,Arjun Sen,New,1,12450,0.08,8200,No,3.2,East,Direct,12450,11454,8200,3254,0.284092893,45901,OK,Yes
+ORD-250524,45929,EAST,West Bengal,Online,Furniture,Standing Desk,Neha Bose,Existing,1,38250,0.1,25000,No,4.2,East,Online,38250,34425,25000,9425,0.273783588,45901,OK,Yes
+ORD-250525,45907,EAST,Odisha,E-commerce,Services,Support Plan,Sara Ali,Existing,5,12050,0.05,2800,Yes,2.6,East,Online,60250,57237.5,14000,43237.5,0.75540511,45901,OK,Yes
+ORD-250526,45926,West ,Gujarat,Online,Accessories,Webcam,Rohit Mehta,New,1,4850,0.1,2400,No,4.3,West,Online,4850,4365,2400,1965,0.450171821,45901,OK,Yes
+ORD-250527,45929,West,Gujarat,Direct,Furniture,Storage Cabinet,,Existing,3,26300,0.03,17500,No,4.5,West,Direct,78900,76533,52500,24033,0.314021403,45901,MISSING SALESPERSON,Yes
+ORD-250528,45929,West,Maharashtra,Online,Furniture,Ergonomic Chair,Emily Chen,New,4,22300,0.15,13500,No,3.9,West,Online,89200,75820,54000,21820,0.287786864,45901,OK,Yes
+ORD-250529,45908,West,Maharashtra,ONLINE,Technology,24-inch Monitor,Emily Chen,Existing,2,17900,0.1,13200,No,3.6,West,Online,35800,32220,26400,5820,0.180633147,45901,OK,Yes
+ORD-250530,45914,West,Gujarat,Direct Sales,Furniture,Standing Desk,Emily Chen,New,1,38000,0.08,25000,No,3.7,West,Direct,38000,34960,25000,9960,0.284897025,45901,OK,Yes
+ORD-250531,45905,West,Maharashtra,Online,Furniture,Storage Cabinet,Karan Patel,Existing,2,26100,0.08,17500,Yes,3,West,Online,52200,48024,35000,13024,0.271197734,45901,OK,Yes
+ORD-250532,45924,West ,Rajasthan, partner ,Technology,24-inch Monitor,Karan Patel,Existing,2,17550,0.18,13200,Yes,2.2,West,Partner,35100,28782,26400,2382,0.082760058,45901,OK,Yes
+ORD-250533,45903,West,Gujarat,Online,Furniture,Storage Cabinet,Emily Chen,Existing,2,26300,0.05,17500,No,5,West,Online,52600,49970,35000,14970,0.299579748,45901,OK,Yes
+ORD-250534,45923,West,Gujarat,E-commerce,Accessories,Webcam,Karan Patel,Existing,8,4650,0.15,2400,No,3.8,West,Online,37200,31620,19200,12420,0.392789374,45901,OK,Yes
+ORD-250535,45919,W,Rajasthan,Online,Services,Support Plan,Rohit Mehta,Existing,2,11900,0.1,2800,No,3.5,West,Online,23800,21420,5600,15820,0.738562092,45901,OK,Yes
+ORD-250536,45908,West,Rajasthan,Online,Technology,24-inch Monitor,Rohit Mehta,Existing,2,18050,0.12,13200,Yes,2.4,West,Online,36100,31768,26400,5368,0.168975069,45901,OK,Yes
+ORD-250537,45925,West,Maharashtra,Direct,Technology,24-inch Monitor,Emily Chen,Existing,4,18500,0,13200,No,4,West,Direct,74000,74000,52800,21200,0.286486486,45901,OK,Yes
+ORD-250538,45904,West,Rajasthan, partner ,Furniture,Standing Desk,Rohit Mehta,New,2,38350,0.1,25000,No,4.3,West,Partner,76700,69030,50000,19030,0.275677242,45901,OK,Yes
+ORD-250539,45920,West,Rajasthan,Direct,Accessories,Webcam,Emily Chen,Existing,7,4850,0.08,2400,No,4.2,West,Direct,33950,31234,16800,14434,0.462124608,45901,OK,Yes
+ORD-250540,45909,West ,Rajasthan,Partner,Furniture,Storage Cabinet,Karan Patel,New,1,26500,0.1,17500,No,3.8,West,Partner,26500,23850,17500,6350,0.266247379,45901,OK,Yes
+ORD-250541,45953,North,Delhi,Direct,Furniture,Ergonomic Chair,Aisha Khan,Existing,1,22500,0.05,13500,No,4.2,North,Direct,22500,21375,13500,7875,0.368421053,45931,OK,Yes
+ORD-250542,45956,NORTH,Punjab,Online,Accessories,Webcam,Meera Shah,Existing,2,4900,0.12,2400,No,4.4,North,Online,9800,8624,4800,3824,0.443413729,45931,OK,Yes
+ORD-250543,45956,N,Punjab,Partner,Technology,24-inch Monitor,Daniel Reed,Existing,4,17750,0.08,13200,No,4.4,North,Partner,71000,65320,52800,12520,0.19167177,45931,OK,Yes
+ORD-250544,45949,North,Delhi,Online,Technology,24-inch Monitor,Aisha Khan,Existing,2,18300,0.08,13200,No,5,North,Online,36600,33672,26400,7272,0.215965788,45931,OK,Yes
+ORD-250545,45948,North,Haryana,Online,Furniture,Storage Cabinet,Meera Shah,New,1,25850,0.1,17500,No,4.5,North,Online,25850,23265,17500,5765,0.24779712,45931,OK,Yes
+ORD-250546,45940,North,Punjab,ONLINE,Furniture,Ergonomic Chair,Aisha Khan,Existing,5,22400,0.1,13500,No,3.8,North,Online,112000,100800,67500,33300,0.330357143,45931,OK,Yes
+ORD-250547,45952,North,Haryana,ONLINE,Services,Support Plan,Aisha Khan,Existing,1,11850,0.1,2800,Yes,2.4,North,Online,11850,10665,2800,7865,0.737458978,45931,OK,Yes
+ORD-250548,45934,North,Delhi, partner ,Accessories,Mouse,Meera Shah,Existing,13,1600,0.12,650,No,4.3,North,Partner,20800,18304,8450,9854,0.538352273,45931,OK,Yes
+ORD-250549,45943,N,Punjab,Direct Sales,Furniture,Standing Desk,Meera Shah,Existing,2,37750,0.03,25000,No,3.9,North,Direct,75500,73235,50000,23235,0.317266334,45931,OK,Yes
+ORD-250550,45947, north ,Delhi,Direct,Technology,Laptop Dock,Meera Shah,Existing,5,12850,0.05,8200,No,4.9,North,Direct,64250,61037.5,41000,20037.5,0.328281794,45931,OK,Yes
+ORD-250551,45934,North,Delhi,Online,Technology,24-inch Monitor,Daniel Reed,Existing,5,18100,0.05,13200,No,4.2,North,Online,90500,85975,66000,19975,0.232334981,45931,OK,Yes
+ORD-250552,45954, north ,Punjab,Partner,Technology,Laptop Dock,Aisha Khan,Existing,6,12700,0.08,8200,No,4.1,North,Partner,76200,70104,49200,20904,0.298185553,45931,OK,Yes
+ORD-250553,45940,NORTH,Haryana,Direct,Services,Support Plan,Aisha Khan,New,6,12350,0.05,2800,No,5,North,Direct,74100,70395,16800,53595,0.761346687,45931,OK,Yes
+ORD-250554,45961, north ,Haryana,E-commerce,Technology,Wireless Headset,Aisha Khan,Existing,7,6400,0.1,3800,No,4.1,North,Online,44800,40320,26600,13720,0.340277778,45931,OK,Yes
+ORD-250555,45957,North,Haryana,Online,Technology,24-inch Monitor,Aisha Khan,New,1,17700,0.08,13200,No,3.4,North,Online,17700,16284,13200,3084,0.189388357,45931,OK,Yes
+ORD-250556,45950,South,Telangana, online ,Accessories,Mouse,Ravi Kumar,Existing,8,1650,0.12,650,No,4.1,South,Online,13200,11616,5200,6416,0.552341598,45931,OK,Yes
+ORD-250557,45933,South,Karnataka,Direct,Services,Support Plan,John Mathew,Existing,1,12050,0.05,2800,No,3.4,South,Direct,12050,11447.5,2800,8647.5,0.75540511,45931,OK,Yes
+ORD-250558,45952,South,Karnataka, online ,Accessories,Keyboard,Ravi Kumar,Existing,4,2900,0.12,1300,No,4,South,Online,11600,10208,5200,5008,0.490595611,45931,OK,Yes
+ORD-250559,45954,South,Karnataka,Partner,Technology,24-inch Monitor,Priya Nair,New,5,17550,0.12,13200,No,4.4,South,Partner,87750,77220,66000,11220,0.145299145,45931,OK,Yes
+ORD-250560,45957,South,Tamil Nadu, direct ,Accessories,Keyboard,Ravi Kumar,New,16,2850,0.03,1300,No,4.1,South,Direct,45600,44232,20800,23432,0.529752216,45931,OK,Yes
+ORD-250561,45953,South,Karnataka,DIRECT,Furniture,Storage Cabinet,Ravi Kumar,Existing,3,26300,0.05,17500,No,4.1,South,Direct,78900,74955,52500,22455,0.299579748,45931,OK,Yes
+ORD-250562,45954,S,Telangana,Direct,Furniture,Ergonomic Chair,Priya Nair,New,5,22100,0.08,13500,No,4.3,South,Direct,110500,101660,67500,34160,0.336022034,45931,OK,Yes
+ORD-250563,45948,South,Karnataka,Direct,Services,Installation,Priya Nair,Existing,3,7600,0.08,3000,No,3.6,South,Direct,22800,20976,9000,11976,0.570938215,45931,OK,Yes
+ORD-250564,45961,South,Telangana,Online,Furniture,Storage Cabinet,John Mathew,Existing,1,26350,0.08,17500,No,4.2,South,Online,26350,24242,17500,6742,0.278112367,45931,OK,Yes
+ORD-250565,45948,S,Telangana,Online,Accessories,Keyboard,Priya Nair,Existing,4,2800,0.1,1300,Yes,3.6,South,Online,11200,10080,5200,4880,0.484126984,45931,OK,Yes
+ORD-250566,45932,S,Tamil Nadu,Direct,Technology,Wireless Headset,John Mathew,Existing,3,6650,0.05,3800,No,4,South,Direct,19950,18952.5,11400,7552.5,0.398496241,45931,OK,Yes
+ORD-250567,45942,South,Karnataka,Online,Technology,Wireless Headset,Ravi Kumar,Existing,7,6500,0.05,3800,No,4.3,South,Online,45500,43225,26600,16625,0.384615385,45931,OK,Yes
+ORD-250568,45942,South,Telangana,Partner,Furniture,Standing Desk,Ravi Kumar,New,4,37300,0.12,25000,No,4.6,South,Partner,149200,131296,100000,31296,0.238362174,45931,OK,Yes
+ORD-250569,45947,South,Tamil Nadu,Online,Accessories,Keyboard,Priya Nair,Existing,8,2800,0.08,1300,No,4.9,South,Online,22400,20608,10400,10208,0.495341615,45931,OK,Yes
+ORD-250570,45945,SOUTH,Telangana,Partner,Services,Support Plan,John Mathew,Existing,5,11700,0.15,2800,No,4.6,South,Partner,58500,49725,14000,35725,0.718451483,45931,OK,Yes
+ORD-250571,45947, east ,West Bengal, online ,Furniture,Ergonomic Chair,Neha Bose,New,4,22650,0.15,13500,No,3.8,East,Online,90600,77010,54000,23010,0.298792365,45931,OK,Yes
+ORD-250572,45958,East,Odisha,Direct,Accessories,Mouse,Neha Bose,New,6,1600,0.05,650,No,3.5,East,Direct,9600,9120,3900,5220,0.572368421,45931,OK,Yes
+ORD-250573,45938,East,West Bengal,Direct,Services,Support Plan,Neha Bose,New,5,12200,0.05,2800,No,3.9,East,Direct,61000,57950,14000,43950,0.758412425,45931,OK,Yes
+ORD-250574,45942,E,Odisha,E-commerce,Furniture,Standing Desk,Arjun Sen,New,1,38350,0.08,25000,No,3.3,East,Online,38350,35282,25000,10282,0.291423389,45931,OK,Yes
+ORD-250575,45950,East,Odisha,Direct,Accessories,Mouse,Neha Bose,Existing,4,1600,0.03,650,No,3.9,East,Direct,6400,6208,2600,3608,0.581185567,45931,OK,Yes
+ORD-250576,45931,East,Odisha,PARTNER,Furniture,Standing Desk,Arjun Sen,Existing,4,38450,0.15,25000,No,4.4,East,Partner,153800,130730,100000,30730,0.235064637,45931,OK,Yes
+ORD-250577,45944, east ,West Bengal,Direct,Technology,24-inch Monitor,Arjun Sen,Existing,3,17900,0.08,13200,No,4.7,East,Direct,53700,49404,39600,9804,0.19844547,45931,OK,Yes
+ORD-250578,45945,East,Assam, online ,Technology,Wireless Headset,Neha Bose,New,8,6400,0.1,3800,No,4.3,East,Online,51200,46080,30400,15680,0.340277778,45931,OK,Yes
+ORD-250579,45939,E,Odisha,Direct,Technology,Wireless Headset,Sara Ali,Existing,5,6500,0.03,3800,No,4.5,East,Direct,32500,31525,19000,12525,0.397303727,45931,OK,Yes
+ORD-250580,45961,E,Odisha,Direct,Technology,24-inch Monitor,Neha Bose,New,1,17900,0,13200,No,3.5,East,Direct,17900,17900,13200,4700,0.262569832,45931,OK,Yes
+ORD-250581,45949,East,Odisha,Online,Services,Installation,Arjun Sen,New,5,7450,0.1,3000,Yes,4.1,East,Online,37250,33525,15000,18525,0.552572707,45931,OK,Yes
+ORD-250582,45942,East,Assam,Direct,Accessories,Mouse,Arjun Sen,New,12,1600,0.03,650,No,4.3,East,Direct,19200,18624,7800,10824,0.581185567,45931,OK,Yes
+ORD-250583,45949, east ,West Bengal,Partner,Furniture,Standing Desk,Neha Bose,New,4,37650,0.12,25000,No,4.5,East,Partner,150600,132528,100000,32528,0.245442473,45931,OK,Yes
+ORD-250584,45953,East,Odisha,Online,Technology,Wireless Headset,Neha Bose,New,5,6450,0.15,3800,No,3.9,East,Online,32250,27412.5,19000,8412.5,0.306885545,45931,OK,Yes
+ORD-250585,45942,East,Odisha, direct ,Technology,Laptop Dock,Sara Ali,Existing,5,12750,0.03,8200,No,4.4,East,Direct,63750,61837.5,41000,20837.5,0.336971902,45931,OK,Yes
+ORD-250586,45957,WEST,Rajasthan,Partner,Technology,24-inch Monitor,Karan Patel,New,3,17600,0.15,13200,No,4.9,West,Partner,52800,44880,39600,5280,0.117647059,45931,OK,Yes
+ORD-250587,45935,West,Maharashtra,Reseller,Furniture,Standing Desk,Emily Chen,New,2,38700,0.15,25000,No,4.1,West,Partner,77400,65790,50000,15790,0.24000608,45931,OK,Yes
+ORD-250588,45940,West,Rajasthan,Online,Technology,24-inch Monitor,Karan Patel,New,2,18550,0.12,13200,No,3.9,West,Online,37100,32648,26400,6248,0.191374663,45931,OK,Yes
+ORD-250589,45950,West,Gujarat,Direct,Technology,Wireless Headset,Karan Patel,New,3,6300,0.08,3800,Yes,3.1,West,Direct,18900,17388,11400,5988,0.344375431,45931,OK,Yes
+ORD-250590,45948,West,Rajasthan,Direct,Accessories,Webcam,Karan Patel,Existing,7,4750,0.03,2400,No,3.5,West,Direct,33250,32252.5,16800,15452.5,0.479110147,45931,OK,Yes
+ORD-250591,45953,WEST,Rajasthan,Direct Sales,Services,Support Plan,Karan Patel,New,1,11750,0.05,2800,No,4.2,West,Direct,11750,11162.5,2800,8362.5,0.749160134,45931,OK,Yes
+ORD-250592,45932,WEST,Gujarat,Online,Technology,Laptop Dock,Rohit Mehta,New,2,12150,0.05,8200,No,3.7,West,Online,24300,23085,16400,6685,0.28958198,45931,OK,Yes
+ORD-250593,45956,West,Rajasthan,Online,Accessories,Mouse,Rohit Mehta,New,3,1600,0.1,650,No,3.8,West,Online,4800,4320,1950,2370,0.548611111,45931,OK,Yes
+ORD-250594,45960,West ,Maharashtra,Online,Services,Installation,Emily Chen,Existing,3,7300,0.12,3000,No,5,West,Online,21900,19272,9000,10272,0.533001245,45931,OK,Yes
+ORD-250595,45952,West,Gujarat,Online,Furniture,Storage Cabinet,Rohit Mehta,Existing,1,26350,0.08,17500,No,3.9,West,Online,26350,24242,17500,6742,0.278112367,45931,OK,Yes
+ORD-250596,45938,West,Gujarat,Partner,Furniture,Storage Cabinet,Emily Chen,Existing,1,26750,0.1,17500,No,4.5,West,Partner,26750,24075,17500,6575,0.273104881,45931,OK,Yes
+ORD-250597,45961,West,Maharashtra,Online,Accessories,Webcam,Rohit Mehta,Existing,2,4900,0.1,2400,No,3.4,West,Online,9800,8820,4800,4020,0.455782313,45931,OK,Yes
+ORD-250598,45943,WEST,Maharashtra,Direct,Technology,Laptop Dock,Karan Patel,New,4,12250,0,8200,Yes,2.6,West,Direct,49000,49000,32800,16200,0.330612245,45931,OK,Yes
+ORD-250599,45938,West,Maharashtra,Partner,Furniture,Storage Cabinet,Rohit Mehta,New,2,26550,0.12,17500,No,3.7,West,Partner,53100,46728,35000,11728,0.25098442,45931,OK,Yes
+ORD-250600,45949,W,Rajasthan,ONLINE,Technology,Laptop Dock,Rohit Mehta,New,1,12500,0.08,8200,No,,West,Online,12500,11500,8200,3300,0.286956522,45931,MISSING RATING,Yes
+ORD-250601,45978,North,Punjab,E-commerce,Accessories,Webcam,Aisha Khan,New,12,4700,0.12,2400,No,4,North,Online,56400,49632,28800,20832,0.419729207,45962,OK,Yes
+ORD-250602,45988,North,Punjab,Direct,Furniture,Ergonomic Chair,Meera Shah,Existing,4,22300,0,13500,No,3.3,North,Direct,89200,89200,54000,35200,0.394618834,45962,OK,Yes
+ORD-250603,45981,North,Punjab,Direct,Furniture,Ergonomic Chair,Meera Shah,New,3,22250,0.03,13500,No,4,North,Direct,66750,64747.5,40500,24247.5,0.374493224,45962,OK,Yes
+ORD-250604,45969,North,Haryana,Online,Technology,Wireless Headset,Daniel Reed,New,9,6600,0.1,3800,No,3.3,North,Online,59400,53460,34200,19260,0.36026936,45962,OK,Yes
+ORD-250605,45968,North,Delhi,Online,Furniture,Storage Cabinet,Meera Shah,Existing,4,26150,0.1,17500,No,3.8,North,Online,104600,94140,70000,24140,0.256426599,45962,OK,Yes
+ORD-250606,45967,North,Haryana, online ,Technology,Wireless Headset,Meera Shah,New,3,6650,0.08,3800,No,4.2,North,Online,19950,18354,11400,6954,0.378881988,45962,OK,Yes
+ORD-250607,45969,N,Punjab,Online,Services,Support Plan,Daniel Reed,Existing,7,12050,0.1,2800,No,4.9,North,Online,84350,75915,19600,56315,0.741816505,45962,OK,Yes
+ORD-250608,45990, north ,Delhi,DIRECT,Technology,24-inch Monitor,Meera Shah,Existing,5,18400,0.08,13200,No,3.8,North,Direct,92000,84640,66000,18640,0.220226843,45962,OK,Yes
+ORD-250609,45966, north ,Delhi,Direct,Furniture,Ergonomic Chair,Daniel Reed,Existing,1,22250,0.03,13500,No,4.6,North,Direct,22250,21582.5,13500,8082.5,0.374493224,45962,OK,Yes
+ORD-250610,45969, north ,Punjab,DIRECT,Furniture,Standing Desk,Aisha Khan,New,3,37850,0,25000,No,3.4,North,Direct,113550,113550,75000,38550,0.339498018,45962,OK,Yes
+ORD-250611,45970,North,Delhi,Direct Sales,Furniture,Storage Cabinet,Meera Shah,Existing,3,26400,0.03,17500,Yes,2.2,North,Direct,79200,76824,52500,24324,0.316619806,45962,OK,Yes
+ORD-250612,45965,North,Punjab, online ,Services,Support Plan,Meera Shah,New,1,12150,0.08,2800,No,4.2,North,Online,12150,11178,2800,8378,0.749507962,45962,OK,Yes
+ORD-250613,45984,North,Haryana,Direct Sales,Technology,Laptop Dock,Daniel Reed,New,4,12200,0.05,8200,Yes,2.2,North,Direct,48800,46360,32800,13560,0.292493529,45962,OK,Yes
+ORD-250614,45979,NORTH,Delhi,Direct,Services,Support Plan,Meera Shah,Existing,4,12100,0.05,2800,No,3.8,North,Direct,48400,45980,11200,34780,0.756415833,45962,OK,Yes
+ORD-250615,45985,North,Delhi,Partner,Technology,24-inch Monitor,Aisha Khan,New,5,17600,0.12,13200,No,4.1,North,Partner,88000,77440,66000,11440,0.147727273,45962,OK,Yes
+ORD-250616,45968,South,Karnataka,Partner,Services,Support Plan,John Mathew,Existing,2,11800,0.1,2800,No,4.5,South,Partner,23600,21240,5600,15640,0.736346516,45962,OK,Yes
+ORD-250617,45962,South,Telangana,Online,Technology,24-inch Monitor,Ravi Kumar,Existing,6,17600,0.08,13200,No,4.1,South,Online,105600,97152,79200,17952,0.184782609,45962,OK,Yes
+ORD-250618,45966,South,Telangana, direct ,Accessories,Mouse,Ravi Kumar,New,15,1650,0.03,650,No,3.2,South,Direct,24750,24007.5,9750,14257.5,0.593876913,45962,OK,Yes
+ORD-250619,45968,South,Tamil Nadu,Direct,Services,Support Plan,Ravi Kumar,Existing,2,12300,0.08,2800,No,4,South,Direct,24600,22632,5600,17032,0.752562743,45962,OK,Yes
+ORD-250620,45987,South ,Telangana, direct ,Technology,Laptop Dock,Ravi Kumar,Existing,8,12450,0,8200,No,3.3,South,Direct,99600,99600,65600,34000,0.341365462,45962,OK,Yes
+ORD-250621,45969,South,Karnataka,Online,Furniture,Ergonomic Chair,John Mathew,Existing,6,22600,0.05,13500,Yes,2,South,Online,135600,128820,81000,47820,0.37121565,45962,OK,Yes
+ORD-250622,45988,South,Tamil Nadu,PARTNER,Technology,24-inch Monitor,Ravi Kumar,Existing,5,17900,0.12,13200,No,4.8,South,Partner,89500,78760,66000,12760,0.162011173,45962,OK,Yes
+ORD-250623,45988,South,Telangana, partner ,Accessories,Keyboard,Ravi Kumar,New,3,2750,0.12,1300,No,3.9,South,Partner,8250,7260,3900,3360,0.462809917,45962,OK,Yes
+ORD-250624,45983,South,Telangana,Direct,Furniture,Standing Desk,Priya Nair,Existing,5,37850,0,25000,No,4.5,South,Direct,189250,189250,125000,64250,0.339498018,45962,OK,Yes
+ORD-250625,45963,South,Tamil Nadu,Partner,Furniture,Ergonomic Chair,John Mathew,New,3,21450,0.18,13500,No,4.2,South,Partner,64350,52767,40500,12267,0.232474842,45962,OK,Yes
+ORD-250626,45962,South,Karnataka,Direct,Technology,Wireless Headset,Ravi Kumar,Existing,6,6500,0.05,3800,No,5,South,Direct,39000,37050,22800,14250,0.384615385,45962,OK,Yes
+ORD-250627,45970,SOUTH,Karnataka,Direct,Services,Support Plan,John Mathew,Existing,2,12350,0,2800,No,4.5,South,Direct,24700,24700,5600,19100,0.773279352,45962,OK,Yes
+ORD-250628,45963,South,Karnataka,Direct,Accessories,Webcam,Priya Nair,Existing,11,4700,0,2400,Yes,3.5,South,Direct,51700,51700,26400,25300,0.489361702,45962,OK,Yes
+ORD-250629,45982,South,Tamil Nadu,Direct,Accessories,Keyboard,John Mathew,Existing,17,2850,0.05,1300,No,4.6,South,Direct,48450,46027.5,22100,23927.5,0.519852262,45962,OK,Yes
+ORD-250630,45980,South,Telangana,Online,Furniture,Storage Cabinet,John Mathew,Existing,3,26250,0.05,17500,Yes,3.3,South,Online,78750,74812.5,52500,22312.5,0.298245614,45962,OK,Yes
+ORD-250631,45991,East,Assam, online ,Furniture,Standing Desk,Sara Ali,Existing,3,36900,0.35,25000,No,4.2,East,Online,110700,71955,75000,-3045,-0.042318115,45962,HIGH DISCOUNT,Yes
+ORD-250632,45989,East,West Bengal,Partner,Technology,Wireless Headset,Sara Ali,Existing,4,6500,0.15,3800,No,4.5,East,Partner,26000,22100,15200,6900,0.312217195,45962,OK,Yes
+ORD-250633,45969,EAST,West Bengal, partner ,Furniture,Ergonomic Chair,Arjun Sen,Existing,6,22000,0.1,13500,No,3.4,East,Partner,132000,118800,81000,37800,0.318181818,45962,OK,Yes
+ORD-250634,45987, east ,West Bengal, online ,Furniture,Ergonomic Chair,Neha Bose,New,3,22650,0.08,13500,Yes,2.3,East,Online,67950,62514,40500,22014,0.352145119,45962,OK,Yes
+ORD-250635,45968,EAST,Assam, partner ,Furniture,Storage Cabinet,Neha Bose,Existing,3,26500,0.1,17500,No,4.6,East,Partner,79500,71550,52500,19050,0.266247379,45962,OK,Yes
+ORD-250636,45984,East,Assam,DIRECT,Furniture,Storage Cabinet,Sara Ali,Existing,1,25550,0.05,17500,No,4.7,East,Direct,25550,24272.5,17500,6772.5,0.279019466,45962,OK,Yes
+ORD-250637,45988,East,Odisha,ONLINE,Technology,24-inch Monitor,Arjun Sen,Existing,1,18250,0.12,13200,No,3.1,East,Online,18250,16060,13200,2860,0.178082192,45962,OK,Yes
+ORD-250638,45982,East,Assam,Partner,Technology,Laptop Dock,Neha Bose,Existing,3,12450,0.08,8200,No,4,East,Partner,37350,34362,24600,9762,0.284092893,45962,OK,Yes
+ORD-250639,45981,E,Assam, partner ,Accessories,Mouse,Sara Ali,Existing,14,1600,0.1,650,No,3.6,East,Partner,22400,20160,9100,11060,0.548611111,45962,OK,Yes
+ORD-250640,45991,East,Odisha,Partner,Furniture,Storage Cabinet,Arjun Sen,New,3,26600,0.18,17500,No,4.6,East,Partner,79800,65436,52500,12936,0.197689345,45962,OK,Yes
+ORD-250641,45989,E,Odisha,Partner,Furniture,Standing Desk,Neha Bose,Existing,3,37500,0.1,25000,No,4.5,East,Partner,112500,101250,75000,26250,0.259259259,45962,OK,Yes
+ORD-250642,45986,East,West Bengal,Direct,Furniture,Standing Desk,Neha Bose,Existing,3,37250,0.08,25000,No,4.3,East,Direct,111750,102810,75000,27810,0.270498979,45962,OK,Yes
+ORD-250643,45987, east ,Odisha,Online,Technology,Laptop Dock,Arjun Sen,New,3,12150,0.1,8200,No,3.4,East,Online,36450,32805,24600,8205,0.250114312,45962,OK,Yes
+ORD-250644,45965,East,Odisha, partner ,Furniture,Storage Cabinet,Arjun Sen,New,1,26650,0.1,17500,No,4.3,East,Partner,26650,23985,17500,6485,0.270377319,45962,OK,Yes
+ORD-250645,45988,East,West Bengal, online ,Furniture,Ergonomic Chair,Sara Ali,Existing,3,22350,0.05,13500,No,4.1,East,Online,67050,63697.5,40500,23197.5,0.364182268,45962,OK,Yes
+ORD-250646,45965,West,Rajasthan,Direct Sales,Furniture,Ergonomic Chair,Karan Patel,Existing,1,22450,0.08,13500,No,4.9,West,Direct,22450,20654,13500,7154,0.346373584,45962,OK,Yes
+ORD-250647,45962,West,Rajasthan, partner ,Technology,24-inch Monitor,Emily Chen,New,3,18500,0.1,13200,No,4.5,West,Partner,55500,49950,39600,10350,0.207207207,45962,OK,Yes
+ORD-250648,45972,West,Gujarat,Direct,Furniture,Ergonomic Chair,Rohit Mehta,New,1,22050,0.05,13500,No,4.3,West,Direct,22050,20947.5,13500,7447.5,0.355531686,45962,OK,Yes
+ORD-250649,45991,West,Rajasthan,E-commerce,Furniture,Standing Desk,Emily Chen,Existing,3,39150,0.1,25000,Yes,3.7,West,Online,117450,105705,75000,30705,0.290478218,45962,OK,Yes
+ORD-250650,45990,West,Maharashtra,Online,Furniture,Standing Desk,Karan Patel,Existing,3,37350,0.08,25000,No,4.5,West,Online,112050,103086,75000,28086,0.272452127,45962,OK,Yes
+ORD-250651,45975,West,Rajasthan,Online,Technology,Laptop Dock,Emily Chen,Existing,4,12800,0.08,8200,No,4.4,West,Online,51200,47104,32800,14304,0.303668478,45962,OK,Yes
+ORD-250652,45971,West,Gujarat,Online,Furniture,Ergonomic Chair,Rohit Mehta,New,2,22650,0.08,13500,No,4.4,West,Online,45300,41676,27000,14676,0.352145119,45962,OK,Yes
+ORD-250653,45978,WEST,Maharashtra,Direct,Services,Support Plan,Karan Patel,New,3,11700,0.05,2800,No,3.5,West,Direct,35100,33345,8400,24945,0.748088169,45962,OK,Yes
+ORD-250654,45971,West ,Rajasthan,Reseller,Furniture,Ergonomic Chair,Emily Chen,Existing,1,21400,0.12,13500,No,3.8,West,Partner,21400,18832,13500,5332,0.283135089,45962,OK,Yes
+ORD-250655,45978,West,Gujarat,Online,Technology,24-inch Monitor,Karan Patel,Existing,2,17650,0.1,13200,No,3.9,West,Online,35300,31770,26400,5370,0.169027384,45962,OK,Yes
+ORD-250656,45973,W,Gujarat,Reseller,Services,Support Plan,Rohit Mehta,New,4,11950,0.12,2800,No,4.2,West,Partner,47800,42064,11200,30864,0.733739064,45962,OK,Yes
+ORD-250657,45987,West ,Rajasthan,Partner,Furniture,Storage Cabinet,Rohit Mehta,Existing,2,26100,0.18,17500,No,3.8,West,Partner,52200,42804,35000,7804,0.182319409,45962,OK,Yes
+ORD-250658,45965,West ,Rajasthan,Partner,Services,Support Plan,Karan Patel,New,2,12050,0.1,2800,No,4,West,Partner,24100,21690,5600,16090,0.741816505,45962,OK,Yes
+ORD-250659,45978,West,Maharashtra,Direct,Furniture,Standing Desk,Karan Patel,Existing,2,38650,0.42,25000,No,3.5,West,Direct,77300,44834,50000,-5166,-0.115225052,45962,HIGH DISCOUNT,Yes
+ORD-250660,45968,WEST,Maharashtra,Direct,Furniture,Standing Desk,Rohit Mehta,Existing,1,38500,0.05,25000,No,4.7,West,Direct,38500,36575,25000,11575,0.316473001,45962,OK,Yes
+ORD-250661,46000,NORTH,Haryana,Online,Services,Installation,Meera Shah,Existing,4,7500,0.12,3000,No,3.9,North,Online,30000,26400,12000,14400,0.545454545,45992,OK,Yes
+ORD-250662,46019,North,Punjab,Direct Sales,Furniture,Ergonomic Chair,Aisha Khan,Existing,1,21800,0.05,13500,No,4.4,North,Direct,21800,20710,13500,7210,0.348140995,45992,OK,Yes
+ORD-250663,45992,N,Haryana,Online,Furniture,Storage Cabinet,,Existing,3,26750,0.1,17500,No,3.3,North,Online,80250,72225,52500,19725,0.273104881,45992,MISSING SALESPERSON,Yes
+ORD-250664,46006,North,Delhi,Direct,Technology,Laptop Dock,Aisha Khan,New,3,12550,0.03,8200,Yes,3.8,North,Direct,37650,36520.5,24600,11920.5,0.326405717,45992,OK,Yes
+ORD-250665,46020,North,Haryana,E-commerce,Accessories,Webcam,Meera Shah,New,7,4800,0.1,2400,Yes,2.6,North,Online,33600,30240,16800,13440,0.444444444,45992,OK,Yes
+ORD-250666,46021, north ,Punjab,Online,Technology,24-inch Monitor,Aisha Khan,Existing,6,18400,0.15,13200,No,3.3,North,Online,110400,93840,79200,14640,0.15601023,45992,OK,Yes
+ORD-250667,46015, north ,Delhi,DIRECT,Services,Installation,Aisha Khan,Existing,1,7600,0.03,3000,No,4.5,North,Direct,7600,7372,3000,4372,0.593054802,45992,OK,Yes
+ORD-250668,45995,North,Haryana,Partner,Furniture,Ergonomic Chair,Aisha Khan,Existing,4,21900,0.12,13500,No,4.4,North,Partner,87600,77088,54000,23088,0.299501868,45992,OK,Yes
+ORD-250669,46016,NORTH,Punjab,E-commerce,Accessories,Webcam,Meera Shah,Existing,7,4650,0.1,2400,No,4.3,North,Online,32550,29295,16800,12495,0.426523297,45992,OK,Yes
+ORD-250670,46005,North,Delhi,Partner,Technology,Wireless Headset,Meera Shah,New,10,6700,0.12,3800,No,4.7,North,Partner,67000,58960,38000,20960,0.355495251,45992,OK,Yes
+ORD-250671,46016,North,Haryana,E-commerce,Technology,Laptop Dock,Meera Shah,Existing,1,12400,0.05,8200,No,3,North,Online,12400,11780,8200,3580,0.303904924,45992,OK,Yes
+ORD-250672,46020,North,Delhi,Direct Sales,Services,Installation,Daniel Reed,Existing,7,7500,0.03,3000,No,2.8,North,Direct,52500,50925,21000,29925,0.587628866,45992,OK,Yes
+ORD-250673,46015,North,Delhi,Direct Sales,Technology,24-inch Monitor,Meera Shah,Existing,1,18050,0.03,13200,No,4.6,North,Direct,18050,17508.5,13200,4308.5,0.246080475,45992,OK,Yes
+ORD-250674,46020,NORTH,Punjab,Online,Furniture,Standing Desk,Daniel Reed,New,4,37850,0.08,25000,Yes,3.1,North,Online,151400,139288,100000,39288,0.282063064,45992,OK,Yes
+ORD-250675,46000,North,Haryana,Reseller,Accessories,Webcam,Aisha Khan,Existing,11,4800,0.15,2400,Yes,2.9,North,Partner,52800,44880,26400,18480,0.411764706,45992,OK,Yes
+ORD-250676,46005,South,Tamil Nadu,Partner,Technology,24-inch Monitor,John Mathew,Existing,2,18200,0.12,13200,No,5,South,Partner,36400,32032,26400,5632,0.175824176,45992,OK,Yes
+ORD-250677,46022,South,Telangana,Direct,Furniture,Storage Cabinet,Priya Nair,New,5,26650,0.03,17500,No,5,South,Direct,133250,129252.5,87500,41752.5,0.323030502,45992,OK,Yes
+ORD-250678,46012,SOUTH,Karnataka,Online,Technology,24-inch Monitor,John Mathew,Existing,3,17700,0.1,13200,No,4.5,South,Online,53100,47790,39600,8190,0.171374765,45992,OK,Yes
+ORD-250679,46009,S,Tamil Nadu, online ,Technology,Wireless Headset,Ravi Kumar,Existing,11,6300,0.05,3800,No,4.5,South,Online,69300,65835,41800,24035,0.365079365,45992,OK,Yes
+ORD-250680,45999,South ,Telangana,Online,Services,Installation,John Mathew,New,5,7400,0.08,3000,No,3.8,South,Online,37000,34040,15000,19040,0.559341951,45992,OK,Yes
+ORD-250681,46010,South,Tamil Nadu,Direct,Services,Support Plan,Priya Nair,New,5,11850,0.05,2800,No,4.1,South,Direct,59250,56287.5,14000,42287.5,0.751276926,45992,OK,Yes
+ORD-250682,46005,S,Telangana,Online,Technology,Laptop Dock,Priya Nair,Existing,6,12450,0.12,8200,No,4.5,South,Online,74700,65736,49200,16536,0.251551661,45992,OK,Yes
+ORD-250683,46008,South,Telangana,Direct,Accessories,Keyboard,John Mathew,Existing,16,2750,0.05,1300,No,4.3,South,Direct,44000,41800,20800,21000,0.502392344,45992,OK,Yes
+ORD-250684,46001,S,Telangana,Online,Accessories,Webcam,Priya Nair,Existing,14,4700,0.05,2400,No,4.6,South,Online,65800,62510,33600,28910,0.462486002,45992,OK,Yes
+ORD-250685,45994,South,Karnataka,Direct,Technology,24-inch Monitor,Ravi Kumar,Existing,5,18200,0.03,13200,No,4.3,South,Direct,91000,88270,66000,22270,0.252294098,45992,OK,Yes
+ORD-250686,46003,South,Tamil Nadu,Online,Services,Installation,Ravi Kumar,Existing,5,7500,0.1,3000,Yes,2.7,South,Online,37500,33750,15000,18750,0.555555556,45992,OK,Yes
+ORD-250687,45993,SOUTH,Karnataka,Direct,Services,Support Plan,Ravi Kumar,Existing,2,11900,0.05,2800,No,4,South,Direct,23800,22610,5600,17010,0.752321981,45992,OK,Yes
+ORD-250688,46009,South,Telangana,Online,Technology,Laptop Dock,Ravi Kumar,New,3,12800,0.05,8200,No,5,South,Online,38400,36480,24600,11880,0.325657895,45992,OK,Yes
+ORD-250689,46015,SOUTH,Telangana,E-commerce,Furniture,Standing Desk,Ravi Kumar,Existing,2,39000,0.1,25000,No,4.2,South,Online,78000,70200,50000,20200,0.287749288,45992,OK,Yes
+ORD-250690,46015,South,Tamil Nadu,Direct,Accessories,Webcam,John Mathew,Existing,2,4900,0.03,2400,No,5,South,Direct,9800,9506,4800,4706,0.495055754,45992,OK,Yes
+ORD-250691,45994,East,Assam,Direct,Furniture,Ergonomic Chair,Arjun Sen,New,3,22450,0.05,13500,No,3.7,East,Direct,67350,63982.5,40500,23482.5,0.367014418,45992,OK,Yes
+ORD-250692,46018, east ,West Bengal,Online,Services,Support Plan,Sara Ali,New,2,12050,0.12,2800,No,4.2,East,Online,24100,21208,5600,15608,0.735948699,45992,OK,Yes
+ORD-250693,46003,East,Odisha,Online,Furniture,Standing Desk,Neha Bose,Existing,3,37550,0.15,25000,No,4,East,Online,112650,95752.5,75000,20752.5,0.216730634,45992,OK,Yes
+ORD-250694,46013,EAST,Assam,Partner,Technology,24-inch Monitor,Sara Ali,Existing,3,18400,0.12,13200,No,5,East,Partner,55200,48576,39600,8976,0.184782609,45992,OK,Yes
+ORD-250695,45993,East,Odisha,Online,Accessories,Mouse,Arjun Sen,New,14,1550,0.15,650,No,4.5,East,Online,21700,18445,9100,9345,0.506641366,45992,OK,Yes
+ORD-250696,46018,East,Odisha, direct ,Furniture,Storage Cabinet,Neha Bose,New,5,26350,0.08,17500,No,4.9,East,Direct,131750,121210,87500,33710,0.278112367,45992,OK,Yes
+ORD-250697,46012,E,West Bengal,E-commerce,Technology,24-inch Monitor,Neha Bose,Existing,5,17500,0.12,13200,No,4.3,East,Online,87500,77000,66000,11000,0.142857143,45992,OK,Yes
+ORD-250698,46022,East,West Bengal,DIRECT,Accessories,Mouse,Neha Bose,Existing,17,1600,0.03,650,No,5,East,Direct,27200,26384,11050,15334,0.581185567,45992,OK,Yes
+ORD-250699,45997,E,Assam, online ,Furniture,Standing Desk,Sara Ali,New,5,38450,0.1,25000,No,4.5,East,Online,192250,173025,125000,48025,0.277561046,45992,OK,Yes
+ORD-250700,46021,East,West Bengal,Direct,Technology,Wireless Headset,Sara Ali,Existing,8,6400,0.05,3800,No,4.7,East,Direct,51200,48640,30400,18240,0.375,45992,OK,Yes
+ORD-250701,46017,East,Odisha,Online,Technology,24-inch Monitor,Neha Bose,Existing,6,18300,0.12,13200,No,5,East,Online,109800,96624,79200,17424,0.180327869,45992,OK,Yes
+ORD-250702,46006,East,Assam,Partner,Technology,Laptop Dock,Sara Ali,Existing,8,12300,0.1,8200,No,3.7,East,Partner,98400,88560,65600,22960,0.259259259,45992,OK,Yes
+ORD-250703,45995,EAST,Assam,ONLINE,Furniture,Storage Cabinet,Neha Bose,Existing,5,26400,0.08,17500,No,3.3,East,Online,132000,121440,87500,33940,0.279479578,45992,OK,Yes
+ORD-250704,46009,East,Assam,Online,Furniture,Ergonomic Chair,Arjun Sen,Existing,5,21700,0.1,13500,No,3.6,East,Online,108500,97650,67500,30150,0.30875576,45992,OK,Yes
+ORD-250705,46005,East,Assam,Online,Services,Installation,Neha Bose,Existing,2,7550,0.08,3000,No,4.2,East,Online,15100,13892,6000,7892,0.568096746,45992,OK,Yes
+ORD-250706,45995,West,Maharashtra, direct ,Furniture,Storage Cabinet,Karan Patel,Existing,1,25850,0.05,17500,No,3.8,West,Direct,25850,24557.5,17500,7057.5,0.287386745,45992,OK,Yes
+ORD-250707,46004,West,Gujarat, direct ,Accessories,Keyboard,Karan Patel,New,8,2800,0.05,1300,No,3.4,West,Direct,22400,21280,10400,10880,0.511278195,45992,OK,Yes
+ORD-250708,46008,West,Rajasthan,Partner,Technology,24-inch Monitor,Emily Chen,New,4,17700,0.1,13200,No,3.9,West,Partner,70800,63720,52800,10920,0.171374765,45992,OK,Yes
+ORD-250709,46000,West,Gujarat,Online,Technology,24-inch Monitor,Karan Patel,Existing,3,17700,0.12,13200,No,4.2,West,Online,53100,46728,39600,7128,0.152542373,45992,OK,Yes
+ORD-250710,45998,West,Maharashtra,Online,Technology,24-inch Monitor,Karan Patel,Existing,4,18150,0.15,13200,No,4.2,West,Online,72600,61710,52800,8910,0.144385027,45992,OK,Yes
+ORD-250711,46018,West,Maharashtra,Partner,Services,Installation,Rohit Mehta,Existing,5,7500,0.12,3000,No,4.2,West,Partner,37500,33000,15000,18000,0.545454545,45992,OK,Yes
+ORD-250712,45999,West,Rajasthan,Direct,Furniture,Storage Cabinet,Rohit Mehta,Existing,3,26650,0,17500,No,3.2,West,Direct,79950,79950,52500,27450,0.343339587,45992,OK,Yes
+ORD-250713,46005,W,Maharashtra,DIRECT,Technology,Laptop Dock,Rohit Mehta,Existing,4,12250,0,8200,No,4.2,West,Direct,49000,49000,32800,16200,0.330612245,45992,OK,Yes
+ORD-250714,46001,WEST,Rajasthan,Online,Services,Installation,Emily Chen,New,3,7650,0.05,3000,No,4,West,Online,22950,21802.5,9000,12802.5,0.587203302,45992,OK,Yes
+ORD-250715,46016,West,Maharashtra,Online,Technology,Wireless Headset,Emily Chen,Existing,2,6600,0.12,3800,No,4,West,Online,13200,11616,7600,4016,0.345730028,45992,OK,Yes
+ORD-250716,46021,West,Rajasthan,Partner,Accessories,Webcam,Emily Chen,Existing,4,4850,0.1,2400,No,3.8,West,Partner,19400,17460,9600,7860,0.450171821,45992,OK,Yes
+ORD-250717,46007,West ,Maharashtra,Direct,Furniture,Storage Cabinet,Emily Chen,New,3,26500,0.08,17500,No,3.4,West,Direct,79500,73140,52500,20640,0.282198523,45992,OK,Yes
+ORD-250718,45993,W,Rajasthan,Online,Accessories,Keyboard,Emily Chen,Existing,2,2700,0.1,1300,No,3.9,West,Online,5400,4860,2600,2260,0.465020576,45992,OK,Yes
+ORD-250719,46010,West ,Gujarat,Online,Services,Support Plan,Karan Patel,New,1,11650,0.1,2800,No,4.1,West,Online,11650,10485,2800,7685,0.732951836,45992,OK,Yes
+ORD-250720,46013,West,Rajasthan,Partner,Accessories,Webcam,Karan Patel,Existing,4,4850,0.08,2400,No,4.1,West,Partner,19400,17848,9600,8248,0.462124608,45992,OK,Yes
+ORD-250158,45727,East,Assam,Online,Technology,Wireless Headset,Sara Ali,New,1,6600,0.05,3800,No,4.4,East,Online,6600,6270,3800,2470,0.393939394,45717,DUPLICATE,No
+ORD-250573,45938,East,West Bengal,Direct,Services,Support Plan,Neha Bose,New,5,12200,0.05,2800,No,3.9,East,Direct,61000,57950,14000,43950,0.758412425,45931,DUPLICATE,No
+ORD-250270,45792,South,Karnataka,Direct,Services,Support Plan,Ravi Kumar,New,1,11950,0.03,2800,No,4.5,South,Direct,11950,11591.5,2800,8791.5,0.758443687,45778,DUPLICATE,No
+ORD-250526,45926,West ,Gujarat,Online,Accessories,Webcam,Rohit Mehta,New,1,4850,0.1,2400,No,4.3,West,Online,4850,4365,2400,1965,0.450171821,45901,DUPLICATE,No
+ORD-250123,45722, north ,Haryana,Reseller,Technology,24-inch Monitor,Meera Shah,Existing,4,18350,0.12,13200,No,3.4,North,Partner,73400,64592,52800,11792,0.182561308,45717,DUPLICATE,No
+ORD-250170,45742,West,Rajasthan,Partner,Services,Installation,Rohit Mehta,New,2,7650,0.1,3000,No,4,West,Partner,15300,13770,6000,7770,0.564270153,45717,DUPLICATE,No
+ORD-250209,45758,South ,Tamil Nadu,Partner,Services,Support Plan,Priya Nair,Existing,4,12100,0.18,2800,No,4.4,South,Partner,48400,39688,11200,28488,0.717798831,45748,DUPLICATE,No
+ORD-250276,45787,East,Odisha,Online,Furniture,Storage Cabinet,Neha Bose,Existing,2,26250,0.15,17500,No,4,East,Online,52500,44625,35000,9625,0.215686275,45778,DUPLICATE,No
