@@ -9,7 +9,7 @@
 | **Author** | Claude (on behalf of chakra.urs@gmail.com) |
 | **Date** | 2026-08-01 |
 | **Figma** | — (no Figma spec provided; see Open questions) |
-| **PR / Commit** | [PR #3](https://github.com/Ashok31/tekanalyticservice/pull/3) (PR #2 merged only the initial draft) |
+| **PR / Commit** | [PR #4](https://github.com/Ashok31/tekanalyticservice/pull/4) (adds test coverage; PR #3 merged the dashboard itself, PR #2 merged only the initial draft) |
 
 ## Description
 Build a standalone, client-side sales dashboard (`dashboard.html`) that loads a static CSV
