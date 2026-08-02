@@ -225,3 +225,4 @@ These NFRs apply to **all** features unless explicitly exempted. Any exemption m
 | [REQ-006](requirements/REQ-006-data-export.md) | Data export functionality | API | Approved |
 | [REQ-007](requirements/REQ-007-data-delete.md) | Data delete functionality | API + UI | Implemented |
 | [REQ-008](requirements/REQ-008-historical-data-ingestion-job.md) | Historical data ingestion job | Infrastructure / Data | Draft |
+| [REQ-011](requirements/REQ-011-sales-dashboard-csv.md) | Sales dashboard from CSV data | UI | Approved |

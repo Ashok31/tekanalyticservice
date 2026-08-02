@@ -155,7 +155,7 @@ Always include the following sections in every PR description:
 ## Requirements
 <!-- Link to the requirement file: docs/requirements/REQ-<ID>-<title>.md -->
 - Implements: [REQ-<ID>](../docs/requirements/REQ-<ID>-<title>.md)
-- Jira: [KN-<N>](https://srivenkatarama.atlassian.net/browse/KN-<N>)
+- Jira: [SCRUM-<N>](https://teksystems-team-wwydvs1i.atlassian.net/browse/SCRUM-<N>)
 
 ## Acceptance criteria covered
 <!-- List each AC from the requirement file and confirm it is met -->
@@ -443,10 +443,10 @@ Never duplicate content between GitHub and Confluence. Each has a distinct purpo
 | Roadmap & release planning | ❌ | ✅ |
 
 ### Confluence Setup
-- **Cloud ID**: `3f5031a1-3ffb-40ce-b0d0-fec16f52130a`
-- **Site**: `https://srivenkatarama.atlassian.net/wiki`
-- **Space**: Personal space (`spaceId: 65858`)
-- **Parent page for all design docs**: `analyticservice — Design Documents Index` (`pageId: 7995404`)
+- **Cloud ID**: `f21ce0eb-60f6-49d3-804c-476c3a5d1432`
+- **Site**: `https://teksystems-team-wwydvs1i.atlassian.net/wiki`
+- **Space**: Ashok Peddhirappa's personal space (`spaceId: 98312`, key `~61d7097f326554006c190f2f`)
+- **Parent page for all design docs**: `analyticservice — Design Documents Index` (`pageId: 294928`)
 - Each feature/component gets its own **child page** titled `[analyticservice] <Feature or Component Name>`.
 
 ### Rule: Always Cross-Reference Automatically

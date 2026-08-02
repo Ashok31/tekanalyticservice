@@ -5,11 +5,11 @@
 | **ID** | REQ-011 |
 | **Jira ticket** | [SCRUM-6](https://teksystems-team-wwydvs1i.atlassian.net/browse/SCRUM-6) |
 | **Type** | UI |
-| **Status** | Draft |
+| **Status** | Approved |
 | **Author** | Claude (on behalf of chakra.urs@gmail.com) |
 | **Date** | 2026-08-01 |
 | **Figma** | — (no Figma spec provided; see Open questions) |
-| **PR / Commit** | — |
+| **PR / Commit** | [PR #3](https://github.com/Ashok31/tekanalyticservice/pull/3) (PR #2 merged only the initial draft) |
 
 ## Description
 Build a standalone, client-side sales dashboard (`dashboard.html`) that loads a static CSV
@@ -137,18 +137,6 @@ this feature has no backend or database component._
 - [ ] No Figma spec has been provided for this UI. Per CLAUDE.md §8.2/§11, a Figma spec is
       normally required before writing UI code — confirm whether to proceed from this written
       spec alone or provide a Figma link first.
-- [ ] **No target/quota column exists in `data/sales_data.csv`.** The regional
-      target-attainment chart (AC-4) needs a target value per region to compare actual revenue
-      against. Options: (a) add a `Region_Target` column to the CSV, (b) hardcode/derive
-      targets in `dashboard.html` (e.g. prior-period average), or (c) drop "attainment" and
-      show actual revenue by region only. Needs a decision before implementation.
-- [ ] The CSV already ships pre-cleaned `Clean_Region` / `Clean_Channel` columns alongside
-      `Region_Raw` / `Sales_Channel_Raw`. Should the dashboard use `Clean_Region`/`Clean_Channel`
-      as-is, or ignore them and always derive its own trim + title-case from the `_Raw` columns
-      per AC-2 (so the dashboard's cleaning logic doesn't silently depend on upstream cleaning)?
-- [ ] `Data_Quality_Flag` and `Include_In_Analysis` columns exist — should row
-      inclusion/exclusion (AC-8) key off `Include_In_Analysis == "Yes"` rather than (or in
-      addition to) missing numeric fields?
 - [ ] Should filters be single-select or multi-select dropdowns?
 - [ ] Should Net Revenue/Profit be currency-formatted, and if so, in what locale/currency?
 - [ ] Is `dashboard.html` served as a static file from an existing route, or opened directly
@@ -158,3 +146,6 @@ this feature has no backend or database component._
 | Date | Decision | Reason |
 |------|----------|--------|
 | 2026-08-01 | Client-side only, no backend/API | SCRUM-6 scope is CSV-in-browser via PapaParse, not a service-backed dashboard |
+| 2026-08-01 | Target(region) = region's own average monthly Net_Revenue across the year, labeled "Target (avg. monthly)" | No target/quota column exists in the CSV; approved as a computed stand-in benchmark (see design doc) |
+| 2026-08-01 | Dashboard derives its own `Region`/`Sales_Channel` from `_Raw` columns (trim+title-case plus an alias map for abbreviations/synonyms), rather than reading `Clean_Region`/`Clean_Channel` | Keeps cleaning logic in `dashboard.html` per the literal spec, while the alias map closes the abbreviation gap so results still match `Clean_Region`/`Clean_Channel` 1:1 (freehand per stakeholder direction; see design doc) |
+| 2026-08-01 | Row inclusion keys off `Include_In_Analysis == "Yes"` | CSV already rolls up all data-quality issues (duplicates, missing fields, etc.) into this single flag |
