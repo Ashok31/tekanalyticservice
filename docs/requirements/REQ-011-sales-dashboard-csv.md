@@ -77,29 +77,29 @@ KPI cards + charts re-render
 ```
 
 ## Acceptance criteria
-- [ ] **AC-1**: Given `dashboard.html` is opened in a browser with `data/sales_data.csv`
+- [x] **AC-1**: Given `dashboard.html` is opened in a browser with `data/sales_data.csv`
       present, when the page loads, then PapaParse parses the CSV and the dashboard renders
       without requiring any backend service.
-- [ ] **AC-2**: Given raw rows contain `Region_Raw` / `Sales_Channel_Raw` values with extra
+- [x] **AC-2**: Given raw rows contain `Region_Raw` / `Sales_Channel_Raw` values with extra
       whitespace or inconsistent casing (e.g. `" east coast "`, `"ONLINE"`), when the data is
       cleaned, then the dashboard displays and filters on trimmed, title-cased values
       (`"East Coast"`, `"Online"`).
-- [ ] **AC-3**: Given the cleaned dataset, when the dashboard renders, then the four KPI cards
+- [x] **AC-3**: Given the cleaned dataset, when the dashboard renders, then the four KPI cards
       (Net Revenue, Profit, Orders, Return Rate) show values consistent with a manual
       calculation over the same rows.
-- [ ] **AC-4**: Given the cleaned dataset, when the dashboard renders, then a monthly revenue
+- [x] **AC-4**: Given the cleaned dataset, when the dashboard renders, then a monthly revenue
       trend chart, a regional target-attainment chart, a category revenue donut, and a
       return-rate-by-channel chart are all displayed.
-- [ ] **AC-5**: Given the Region, Category, or Sales Channel dropdown is changed, when the
+- [x] **AC-5**: Given the Region, Category, or Sales Channel dropdown is changed, when the
       selection is applied, then all four KPI cards and all four charts update to reflect only
       the filtered rows.
-- [ ] **AC-6**: Given a filter combination that matches zero rows, when applied, then the
+- [x] **AC-6**: Given a filter combination that matches zero rows, when applied, then the
       dashboard shows an explicit empty state instead of blank/broken charts or `NaN`/`0`
       values presented as real data.
-- [ ] **AC-7**: Given `data/sales_data.csv` is missing or fails to parse, when the page loads,
+- [x] **AC-7**: Given `data/sales_data.csv` is missing or fails to parse, when the page loads,
       then the dashboard shows a visible error message instead of a blank page or an
       unhandled JS exception.
-- [ ] **AC-8**: Given a row is missing a required numeric field (e.g. revenue or order count),
+- [x] **AC-8**: Given a row is missing a required numeric field (e.g. revenue or order count),
       when the dataset is processed, then that row is excluded from KPI/chart totals and the
       exclusion is reflected in a visible skipped-row indicator (not silently dropped without
       trace).
@@ -149,3 +149,5 @@ this feature has no backend or database component._
 | 2026-08-01 | Target(region) = region's own average monthly Net_Revenue across the year, labeled "Target (avg. monthly)" | No target/quota column exists in the CSV; approved as a computed stand-in benchmark (see design doc) |
 | 2026-08-01 | Dashboard derives its own `Region`/`Sales_Channel` from `_Raw` columns (trim+title-case plus an alias map for abbreviations/synonyms), rather than reading `Clean_Region`/`Clean_Channel` | Keeps cleaning logic in `dashboard.html` per the literal spec, while the alias map closes the abbreviation gap so results still match `Clean_Region`/`Clean_Channel` 1:1 (freehand per stakeholder direction; see design doc) |
 | 2026-08-01 | Row inclusion keys off `Include_In_Analysis == "Yes"` | CSV already rolls up all data-quality issues (duplicates, missing fields, etc.) into this single flag |
+| 2026-08-01 | Extracted cleaning/KPI/chart logic into `reports/dashboard-logic.js` and added `reports/__tests__/dashboard-logic.test.js` (26 Jest tests, all passing) | `dashboard.html`'s inline `<script>` wasn't unit-testable; extraction lets Jest cover it directly per CLAUDE.md's testing requirement |
+| 2026-08-01 | Fixed a bug the new tests caught: a blank `Net_Revenue`/`Profit`/`Month_Start` string coerced to `Number('') === 0` and passed the "required field" check, so blank rows were silently counted as revenue 0 instead of being excluded per AC-8 | `processRows` now checks the raw string is non-empty before coercing to a number |
